@@ -1,0 +1,59 @@
+# 📡 StreamPulse
+
+A free live-TV streaming platform: **10,000+ publicly available channels from 177 countries**, including 1,700+ US, ~190 UK and ~170 Canadian channels — with a Netflix-style browsing UI, instant search, favorites, and resilient HLS playback.
+
+Channel data comes from the open-source [iptv-org](https://github.com/iptv-org/iptv) index of **publicly available, free-to-air streams**. No streams are hosted or re-broadcast by this app.
+
+## Run it
+
+```bash
+node server.mjs          # then open http://localhost:8787
+```
+
+Requires Node 18+ (uses built-in `fetch`). No npm install needed — zero dependencies.
+
+## Refresh the channel catalog
+
+Free streams come and go daily. Rebuild the catalog anytime:
+
+```bash
+node scripts/update-channels.mjs
+```
+
+This downloads the latest iptv-org datasets, joins channels + streams + logos, filters out NSFW/closed channels, picks the best-quality stream per channel, and writes `data/channels.json`.
+
+## Health-check the streams
+
+```bash
+node scripts/check-streams.mjs      # probes all ~10k streams, takes a few minutes
+```
+
+Stamps every channel with `ok: true/false`. The UI then shows **live** badges on verified channels, dims dead ones, sorts live-first, and gains a "Hide offline channels" toggle (on by default; favorites are never hidden). Run it after every catalog refresh — `update-channels.mjs` resets the flags.
+
+## How playback works
+
+1. The player first tries the stream URL **directly** with [hls.js](https://github.com/video-dev/hls.js).
+2. If that fails (missing CORS headers, required User-Agent/Referrer — very common with free streams), it automatically retries through the server's **compatibility proxy** (`/proxy`), which fetches upstream with the right headers and rewrites HLS playlists so segments and encryption keys also flow through it.
+3. Streams that declare required headers skip straight to the proxy.
+
+Even so, expect some dead channels at any given time — broadcasters move URLs and geo-block regions. That's the nature of free IPTV; refreshing the catalog fixes most of it.
+
+## Features
+
+- 🏠 Home with curated rows: US / UK / Canada, News, Sports, Movies, Kids, Music
+- 🔎 Instant search across 10k+ channels (`/` to focus)
+- 🌍 Browse by 177 countries (US/UK/CA pinned) and 30+ categories
+- ❤️ Favorites and 🕘 recently-watched, persisted locally
+- 🎲 "Surprise me" random channel
+- Infinite-scroll grid, lazy-loaded logos, dark theme, responsive layout
+
+## Legal note
+
+This app plays streams that broadcasters themselves publish freely on the internet (free-to-air, FAST and public channels), as indexed by iptv-org. Premium US cable networks (ESPN, HBO, TNT…) are **not** included — there is no legal free source for them; offering those requires licensing deals with the networks or a distributor.
+
+## Roadmap ideas
+
+- EPG (programme guide) via iptv-org's `guides.json`
+- Health-checker script that pings streams and prunes dead ones
+- User accounts + cloud-synced favorites
+- Chromecast / AirPlay support
