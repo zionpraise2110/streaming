@@ -242,6 +242,44 @@ const BRANDS = [
   ['Spanish', 'Canela TV', /\bCanela\b/],
 ];
 
+// Brands whose free streams are official (network-run FAST/OTA/public feeds).
+// Heuristic, curated by hand — premium pay-TV brands are deliberately absent.
+const BRAND_OFFICIAL = new Set([
+  // News — networks that themselves stream free 24/7
+  'ABC News Live', 'CBS News', 'NBC News Now', 'Fox Weather', 'LiveNOW from FOX',
+  'Newsmax', 'NewsNation', 'Cheddar News', 'AccuWeather', 'WeatherNation',
+  'Court TV', 'Law&Crime', 'Scripps News', 'USA Today', 'Bloomberg',
+  'BBC News / BBC America',
+  // Sports FAST
+  'CBS Sports HQ', 'NFL Channel (FAST)', 'Stadium', 'FanDuel TV / TVG', 'Billiard TV',
+  // Entertainment FAST
+  'AXS TV', 'Fuse', 'Revolt',
+  // Kids
+  'PBS Kids',
+  // Lifestyle FAST
+  'Tastemade', 'Motor Trend', 'Love Nature', 'Outside TV', 'Smithsonian Channel',
+  // Music FAST
+  'Vevo', 'Stingray',
+  // Broadcast diginets (free-to-air networks)
+  'ION Television', 'ION Plus', 'Bounce TV', 'Grit', 'Laff', 'Comet', 'Charge!',
+  'Start TV', 'MeTV', 'Cozi TV', 'Heroes & Icons', 'Retro TV', 'Buzzr', 'Circle',
+  // Religious (all free by mission)
+  'TBN', 'Daystar', 'EWTN', 'INSP', '3ABN', 'Hope Channel',
+  // Shopping (free by design)
+  'QVC', 'HSN', 'Jewelry Television', 'ShopLC',
+  // Spanish free/FAST
+  'Estrella TV', 'Canela TV',
+]);
+// Individual official FAST channels under otherwise-premium brands.
+const NAME_OFFICIAL = [/pluto tv/i, /^stories by amc$/i, /^hallmark movies & more$/i];
+// Kept in the report but excluded from the app's US Cable section (noise:
+// numbered simulcast/event feeds of a channel already in the lineup).
+const NAME_EXCLUDE = [/^ABC News Live \d+$/i];
+
+const isOfficial = (brand, name) =>
+  (BRAND_OFFICIAL.has(brand) || NAME_OFFICIAL.some((re) => re.test(name))) &&
+  !NAME_EXCLUDE.some((re) => re.test(name));
+
 const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channels.json'), 'utf8'));
 const us = cat.channels.filter((c) => c.country === 'US');
 
@@ -305,6 +343,20 @@ for (const group of GROUPS) {
 }
 
 fs.writeFileSync(path.join(ROOT, 'data', 'us-cable-channels.md'), md);
+
+// Machine-readable version consumed by the app's "US Cable" section.
+const jsonOut = [];
+for (const [brand, chans] of matches) {
+  for (const c of chans) {
+    jsonOut.push({ id: c.id, brand, group: brandGroup.get(brand), official: isOfficial(brand, c.name) });
+  }
+}
+fs.writeFileSync(
+  path.join(ROOT, 'data', 'us-cable.json'),
+  JSON.stringify({ generated: new Date().toISOString(), channels: jsonOut })
+);
+const officialCount = jsonOut.filter((c) => c.official).length;
+console.log(`us-cable.json: ${jsonOut.length} channels, ${officialCount} flagged official`);
 const esc = (s) => `"${String(s ?? '').replace(/"/g, '""')}"`;
 fs.writeFileSync(
   path.join(ROOT, 'data', 'us-cable-channels.csv'),

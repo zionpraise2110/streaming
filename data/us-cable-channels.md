@@ -3,7 +3,7 @@
 Free, publicly available streams matching recognized US cable-lineup brands.
 Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
-**272 channels covering 129 cable brands (187 verified live).**
+**299 channels covering 146 cable brands (185 verified live).**
 
 > **Read before using commercially:** entries branded as FAST feeds (anything with
 > "Pluto TV" in the name, Stories by AMC, Yo! MTV, CBS Sports HQ, ABC News Live…)
@@ -17,12 +17,12 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Fox News
 
-- 🟢 **Fox News Channel** (720p) — [stream](http://138.121.15.230:9002/FOX-NEWS/index.m3u8) · [site](http://www.foxnews.com/)
+- 🟢 **Fox News Channel** (720p) — [stream](http://40.160.24.52/FOX_NEWS/index.m3u8) · [site](http://www.foxnews.com/)
 - 🔴 **Fox News Radio** (720p) — [stream](https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8) · [site](https://radio.foxnews.com/)
 
 ### Fox Business
 
-- 🟢 **Fox Business Network** (720p) — [stream](http://206.212.244.63/66/index.m3u8) · [site](https://www.foxbusiness.com/)
+- 🟢 **Fox Business Network** (720p) — [stream](http://40.160.24.58/FOX_BUSINESS_NETWORK/index.m3u8) · [site](https://www.foxbusiness.com/)
 
 ### LiveNOW from FOX
 
@@ -30,17 +30,17 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Fox Weather
 
-- 🔴 **Fox Weather** (1080p) — [stream](https://amg01542-foxweatherllc-foxweather-rokuus-e6l7m.amagi.tv/playlist/amg01542-foxweatherllc-foxweather-rokuus/playlist.m3u8) · [site](https://www.foxweather.com/)
+- 🔴 **Fox Weather** (1080p) — [stream](https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8) · [site](https://www.foxweather.com/)
 
 ### CNBC
 
-- 🟢 **CNBC World** (576p) — [stream](http://206.212.244.63/42/index.m3u8) · [site](http://cnbc.com/global-television-shows)
-- 🔴 **CNBC** (720p) — [stream](http://rezofoot.tv/CNBC/index.m3u8) · [site](https://www.cnbc.com/)
+- 🟢 **CNBC World** (576p) — [stream](http://40.160.24.52/CNBC_WORLD/index.m3u8) · [site](http://cnbc.com/global-television-shows)
+- 🔴 **CNBC** (1080p) — [stream](http://40.160.24.52/CNBC/index.m3u8) · [site](https://www.cnbc.com/)
 
 ### Bloomberg
 
 - 🟢 **Bloomberg Originals** (1080p) — [stream](https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8) · [site](https://www.bloomberg.com/originals/live)
-- 🟢 **Bloomberg TV** (2160p) — [stream](https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8) · [site](https://www.bloomberg.com/live/us/btv)
+- 🟢 **Bloomberg TV** (1080p) — [stream](https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8) · [site](https://www.bloomberg.com/live/us/btv)
 
 ### BBC News / BBC America
 
@@ -49,17 +49,22 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 ### Newsmax
 
 - 🟢 **Newsmax 2** (1080p) — [stream](https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8) · [site](https://www.newsmaxtv.com/n2)
-- 🟢 **Newsmax TV** (720p) — [stream](https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8) · [site](https://www.newsmaxtv.com/)
+- 🟢 **Newsmax TV** (720p) — [stream](http://40.160.24.53/NEWSMAX/index.m3u8) · [site](https://www.newsmaxtv.com/)
+- 🔴 **Newsmax Spanish** (1080p) — [stream](https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8)
 
 ### NewsNation
 
-- 🟢 **NewsNation** (720p) — [stream](http://206.212.244.63/712/index.m3u8) · [site](https://www.newsnationnow.com/)
+- 🟢 **NewsNation** (720p) — [stream](http://40.160.24.58/NEWSNATION/index.m3u8) · [site](https://www.newsnationnow.com/)
 
 ### One America News
 
-- 🟢 **OAN Encore** (720p) — [stream](https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8) · [site](https://www.oann.com/)
-- 🟢 **OAN Plus** (1080p) — [stream](https://oan-plus-tcl.amagi.tv/playlist.m3u8) · [site](https://pluto.tv/en/live-tv/oan-plus)
+- 🟢 **OAN Plus** (1080p) — [stream](https://oan-plus-tcl.amagi.tv/playlist.m3u8) · [site](https://www.oan.plus/)
 - 🟢 **One America News Network** (1080p) — [stream](http://40.160.24.55/ONE_AMERICA_NEWS/index.m3u8) · [site](https://www.oann.com/)
+
+### C-SPAN
+
+- 🔴 **C-SPAN** (720p) — [stream](http://40.160.24.52/C-SPAN_HD/index.m3u8) · [site](https://www.c-span.org/)
+- 🔴 **C-SPAN 2** (720p) — [stream](http://40.160.24.52/C-SPAN_2/index.m3u8) · [site](https://www.c-span.org/)
 
 ### Cheddar News
 
@@ -67,16 +72,16 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### AccuWeather
 
-- 🟢 **AccuWeather Network** (720p) — [stream](http://206.212.244.63/674/index.m3u8) · [site](https://www.accuweather.com/)
+- 🟢 **AccuWeather Network** (1080p) — [stream](http://40.160.24.52/AccuWeather/index.m3u8) · [site](https://www.accuweather.com/)
 - 🔴 **AccuWeather NOW** (1080p) — [stream](https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8) · [site](https://watch.plex.tv/live-tv/channel/accuweather-now-2)
 
 ### WeatherNation
 
-- 🟢 **WeatherNation** (1080p) — [stream](https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8) · [site](http://www.weathernationtv.com/)
+- 🟢 **WeatherNation** (1080p) — [stream](http://40.160.24.55/WEATHER_NATION/index.m3u8) · [site](http://www.weathernationtv.com/)
 
 ### Court TV
 
-- 🔴 **Court TV** (1080p) — [stream](https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8) · [site](https://www.courttv.com/)
+- 🔴 **Court TV** (1080p) — [stream](http://40.160.24.52/COURT_TV/index.m3u8) · [site](https://www.courttv.com/)
 
 ### Law&Crime
 
@@ -133,15 +138,19 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### ESPNews
 
-- 🟢 **ESPNews** (720p) — [stream](http://41.223.30.230/ESPNNEWS/index.m3u8) · [site](http://espn.go.com/)
+- 🟢 **ESPNews** (720p) — [stream](http://40.160.24.52/ESPN_NEWS/index.m3u8) · [site](http://espn.go.com/)
+
+### ESPN Deportes
+
+- 🔴 **ESPN Deportes** (720p) — [stream](http://40.160.24.58/ESPN_DEPORTES/index.m3u8) · [site](https://espndeportes.espn.com/)
 
 ### SEC Network
 
-- 🟢 **SEC Network** (720p) — [stream](http://206.212.244.63/2511/index.m3u8) · [site](https://www.secsports.com/)
+- 🟢 **SEC Network** (720p) — [stream](http://40.160.24.55/SEC_NETWORK/index.m3u8) · [site](https://www.secsports.com/)
 
 ### ACC Network
 
-- 🟢 **ACC Network** (720p) — [stream](http://206.212.244.63/2486/index.m3u8) · [site](https://getaccn.com/)
+- 🟢 **ACC Network** (720p) — [stream](http://40.160.24.52/ACC_NETWORK/index.m3u8) · [site](https://getaccn.com/)
 
 ### Big Ten Network
 
@@ -149,19 +158,36 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### FS1
 
-- 🔴 **Fox Sports 1** (720p) — [stream](https://streamvidex.qzz.io/videx/fox1usa/index.m3u8) · [site](https://www.foxsports.com/)
+- 🔴 **Fox Sports 1** (720p) — [stream](http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8) · [site](https://www.foxsports.com/)
+
+### FS2
+
+- 🔴 **Fox Sports 2** — [stream](https://streamvidex.qzz.io/videx/fox2usa/index.m3u8) · [site](https://www.foxsports.com/)
 
 ### Fox Deportes
 
-- 🔴 **Fox Deportes** (1280p) — [stream](https://cors-proxy.cooks.fyi/http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8) · [site](https://www.foxdeportes.com/)
+- 🔴 **Fox Deportes** (720p) — [stream](http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8) · [site](https://www.foxdeportes.com/)
+
+### Fox Soccer Plus
+
+- 🔴 **Fox Soccer Plus** (720p) — [stream](http://40.160.24.52/FOX_SOCCER_PLUS/index.m3u8) · [site](https://www.foxsports.com/soccer/plus)
+
+### CBS Sports Network
+
+- 🔴 **CBS Sports Network USA** (720p) — [stream](http://40.160.24.52/CBS_SPORTS_NETWORK/index.m3u8) · [site](http://www.cbssportsnetwork.com/)
 
 ### CBS Sports HQ
 
 - 🟢 **CBS Sports HQ** (1080p) — [stream](https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8) · [site](https://pluto.tv/en/live-tv/cbs-sports-hq)
 
+### Golf Channel
+
+- 🔴 **Golf Channel** (1080p) — [stream](http://23.237.104.106:8080/USA_GOLF/index.m3u8) · [site](https://www.golfchannel.com/)
+- 🔴 **Golf Channel Latin America** (1080p) — [stream](http://72.1.184.5:8089/play/a0cw/index.m3u8) · [site](http://www.golfchannel-la.com/)
+
 ### NFL Network
 
-- 🟢 **NFL Network** (720p) — [stream](http://206.212.244.63/196/index.m3u8) · [site](https://www.nfl.com/network)
+- 🟢 **NFL Network** (720p) — [stream](http://23.237.104.106:8080/USA_NFL_NETWORK/index.m3u8) · [site](https://www.nfl.com/network)
 
 ### NFL Channel (FAST)
 
@@ -170,6 +196,10 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 ### NBA TV
 
 - 🟢 **NBA TV** (1080p) — [stream](https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8) · [site](http://www.nba.com/nba_tv/)
+
+### MLB Network
+
+- 🔴 **MLB Network** (720p) — [stream](http://40.160.24.52/MLB_Network/index.m3u8) · [site](https://www.mlb.com/network)
 
 ### NHL Network
 
@@ -187,7 +217,15 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Outdoor Channel
 
-- 🟢 **Outdoor Channel** (1080p) — [stream](https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8) · [site](https://www.outdoorchannelplus.com/)
+- 🟢 **Outdoor Channel** (1080p) — [stream](http://40.160.24.55/OUTDOOR_CHANNEL/index.m3u8) · [site](https://www.outdoorchannelplus.com/)
+
+### Sportsman Channel
+
+- 🔴 **Sportsman Channel** (720p) — [stream](http://40.160.24.55/Sportsman_Channel/index.m3u8) · [site](http://www.thesportsmanchannel.com/)
+
+### World Fishing Network
+
+- 🔴 **World Fishing Network** (1080p) — [stream](http://40.160.24.55/WORLD_FISHING_NETWORK/index.m3u8) · [site](https://www.worldfishingnetwork.com/)
 
 ### Stadium
 
@@ -196,6 +234,7 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 ### FanDuel TV / TVG
 
 - 🟢 **FanDuel TV** (720p) — [stream](http://40.160.24.55/TVG/index.m3u8) · [site](https://www.tvg.com/)
+- 🔴 **FanDuel Racing** (720p) — [stream](http://206.212.244.63/6139/index.m3u8) · [site](https://www.tvg.com/)
 
 ### TUDN
 
@@ -213,6 +252,10 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 - 🔴 **NESN** (720p) — [stream](http://23.237.104.106:8080/USA_NESN/index.m3u8) · [site](http://nesn.com/)
 
+### Marquee Sports
+
+- 🔴 **Marquee Sports Network** (1080p) — [stream](http://40.160.24.52/MARQUEE_SPORTS_NETWORK/index.m3u8) · [site](https://www.marqueesportsnetwork.com/)
+
 ## Entertainment
 
 ### A&E
@@ -224,11 +267,13 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 - 🟢 **AMC** (720p) — [stream](http://41.223.30.230/AMC/index.m3u8) · [site](https://www.amc.com/)
 - 🟢 **AMC en Espanol** (720p) — [stream](https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8) · [site](https://watch.plex.tv/live-tv/channel/amc-en-espanol)
-- 🔴 **AMC Latin America** (1080p) — [stream](https://cdn-5.nxplay.com.br/AMC_BRASIL/index.m3u8) · [site](http://www.amctv.la/)
+- 🔴 **AMC Latin America** (1080p) — [stream](http://45.190.156.152/AMC/index.m3u8) · [site](http://www.amctv.la/)
+- 🔴 **AMC Series Latin America** (1080p) — [stream](http://177.245.131.133:8080/AMCSERIES/index.m3u8) · [site](https://www.amcseries.com/)
+- 🔴 **AMC+** (1080p) — [stream](http://40.160.24.52/AMC_PLUS/index.m3u8) · [site](https://www.amcplus.com/)
 
 ### Bravo
 
-- 🟢 **Bravo** (720p) — [stream](http://41.205.93.154/BRAVO/index.m3u8) · [site](https://www.bravotv.com/)
+- 🟢 **Bravo** (1080p) — [stream](http://40.160.24.52/BRAVO/index.m3u8) · [site](https://www.bravotv.com/)
 
 ### Comedy Central
 
@@ -247,16 +292,20 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Freeform
 
-- 🟢 **Freeform** (720p) — [stream](http://190.11.225.124:5000/live/freeform_hd/playlist.m3u8) · [site](https://www.freeform.com/)
+- 🟢 **Freeform** (720p) — [stream](http://40.160.24.52/FREEFORM/index.m3u8) · [site](https://www.freeform.com/)
 
 ### FXX
 
 - 🟢 **FXX** (1080p) — [stream](http://23.237.104.106:8080/USA_FXX/index.m3u8) · [site](https://www.fxnetworks.com/fxx)
 
+### FXM
+
+- 🔴 **FXM** (720p) — [stream](http://40.160.24.52/FXM/index.m3u8) · [site](https://www.fxnetworks.com/fxm)
+
 ### FX
 
 - 🟢 **FX** (1080p) — [stream](http://23.237.104.106:8080/USA_FX/index.m3u8) · [site](http://www.fxnetworks.com/)
-- 🔴 **FX Latin America** (1080p) — [stream](http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fx.stream/playlist.m3u8) · [site](http://www.canalfx.tv/)
+- 🔴 **FX Latin America** (1080p) — [stream](http://45.162.193.35/FX/index.m3u8) · [site](http://www.canalfx.tv/)
 
 ### IFC
 
@@ -268,45 +317,51 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Lifetime
 
-- 🟢 **Lifetime Latin America** (1080p) — [stream](http://138.121.15.230:9002/LIFETIME/index.m3u8) · [site](https://www.historyplay.tv/)
-- 🔴 **Lifetime** (720p) — [stream](http://rezofoot.tv/LIFETIME/index.m3u8) · [site](https://www.aenetworks.tv/our-networks/lifetime)
+- 🟢 **Lifetime Latin America** (1080p) — [stream](http://177.245.131.133:8080/LIFETIME/index.m3u8) · [site](https://www.historyplay.tv/)
+- 🔴 **Lifetime** (720p) — [stream](http://40.160.24.53/LIFETIME/index.m3u8) · [site](https://www.aenetworks.tv/our-networks/lifetime)
+- 🔴 **Lifetime Real Women** (576p) — [stream](http://40.160.24.58/LIFETIME_REAL_WOMEN/index.m3u8) · [site](https://www.aenetworks.tv/our-networks/lifetime)
 
 ### Oxygen
 
-- 🟢 **Oxygen** (720p) — [stream](http://198.58.104.90:8989/oxygen/index.m3u8) · [site](http://www.oxygen.com/)
+- 🟢 **Oxygen** (720p) — [stream](http://40.160.24.55/OXYGEN/index.m3u8) · [site](http://www.oxygen.com/)
 
 ### Paramount Network
 
-- 🔴 **Paramount Network** (720p) — [stream](http://rezofoot.tv/PARAMOUNT-CHANNEL/index.m3u8) · [site](http://www.paramountnetwork.com/)
+- 🔴 **Paramount Network** (720p) — [stream](http://40.160.24.55/PARAMOUNT_CHANNEL/index.m3u8) · [site](http://www.paramountnetwork.com/)
+- 🔴 **Paramount Network Latin America** (720p) — [stream](http://138.186.23.7:8082/PARAMOUNT/index.m3u8) · [site](http://www.paramountnetwork.com/)
 
 ### Pop TV
 
-- 🟢 **Pop TV** (720p) — [stream](http://206.212.244.63/139/index.m3u8)
+- 🟢 **Pop TV** (720p) — [stream](http://40.160.24.55/POP/index.m3u8)
+
+### TNT
+
+- 🔴 **TNT Novelas** (1080p) — [stream](http://138.186.23.7:8082/TNTNOVELAS/index.m3u8)
 
 ### TV Land
 
-- 🔴 **TV Land** (720p) — [stream](http://185.246.209.113/TVLandHD/index.m3u8) · [site](http://www.tvland.com/)
+- 🔴 **TV Land** (720p) — [stream](http://40.160.24.55/TV_LAND/index.m3u8) · [site](http://www.tvland.com/)
 - 🔴 **TV Land Drama** — [stream](https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8) · [site](https://pluto.tv/en/live-tv/tv-land-drama)
 - 🔴 **TV Land Sitcoms** — [stream](https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8) · [site](https://pluto.tv/en/live-tv/tv-land-sitcoms)
 
 ### USA Network
 
 - 🟢 **USA Network** (1080p) — [stream](http://40.160.24.55/USA_NETWORK/index.m3u8) · [site](https://www.usanetwork.com/)
-- 🟢 **USA Network Latin America** (1080p) — [stream](http://138.121.15.230:9002/USA/index.m3u8) · [site](http://www.nbcuniversal.com/brands)
+- 🟢 **USA Network Latin America** (1080p) — [stream](http://45.190.156.152/USA/index.m3u8) · [site](http://www.nbcuniversal.com/brands)
 
 ### Hallmark Movies & Mysteries
 
 - 🟢 **Hallmark Movies & More** (1080p) — [stream](https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709)
-- 🟢 **Hallmark Mystery** (1080p) — [stream](http://206.212.244.63/86/index.m3u8) · [site](https://www.hallmarkmystery.com/)
+- 🟢 **Hallmark Mystery** (1080p) — [stream](http://40.160.24.53/HALLMARK_MOVIES_AND_MYSTERIES/index.m3u8) · [site](https://www.hallmarkmystery.com/)
 
 ### Hallmark Channel
 
 - 🟢 **Hallmark Channel** (1080p) — [stream](http://23.237.104.106:8080/USA_HALLMARK/index.m3u8) · [site](http://www.hallmarkchannel.com/)
-- 🟢 **Hallmark Family** (720p) — [stream](http://206.212.244.63/85/index.m3u8) · [site](https://www.hallmarkfamily.com/)
+- 🟢 **Hallmark Family** (1080p) — [stream](http://40.160.24.53/HALLMARK_DRAMA/index.m3u8) · [site](https://www.hallmarkfamily.com/)
 
 ### Game Show Network
 
-- 🔴 **Game Show Network** (720p) — [stream](https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8) · [site](https://www.gsntv.com/)
+- 🔴 **Game Show Network** (720p) — [stream](http://40.160.24.52/GSN/index.m3u8) · [site](https://www.gsntv.com/)
 
 ### Reelz
 
@@ -326,20 +381,20 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### BET Her
 
-- 🔴 **BET Her** (720p) — [stream](http://41.205.93.154/BETHER/index.m3u8) · [site](http://www.bet.com/)
+- 🔴 **BET Her** (720p) — [stream](http://40.160.24.52/BET_HER/index.m3u8) · [site](http://www.bet.com/)
 
 ### BET
 
 - 🟢 **BET Classics Pluto TV** — [stream](https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8) · [site](https://pluto.tv/live-tv/bet-classics/details)
 - 🟢 **BET Comedy Movies** — [stream](https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8) · [site](https://pluto.tv/live-tv/bet-comedy-movies/details)
 - 🟢 **BET Gospel** (576p) — [stream](http://206.212.244.63/17/index.m3u8) · [site](http://www.bet.com/)
-- 🟢 **BET Jams** (576p) — [stream](http://206.212.244.63/20/index.m3u8) · [site](http://www.bet.com/)
+- 🟢 **BET Jams** (576p) — [stream](http://40.160.24.52/BET_JAMS/index.m3u8) · [site](http://www.bet.com/)
 - 🟢 **BET Pluto TV** — [stream](https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8) · [site](https://pluto.tv/en/live-tv/bet-pluto-tv-ptv1)
 - 🟢 **BET Throwbacks** — [stream](https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8) · [site](https://pluto.tv/live-tv/bet-throwbacks/details)
 - 🟢 **BET Visionaries** — [stream](https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8) · [site](https://pluto.tv/live-tv/bet-visionaries/details)
-- 🔴 **BET** (720p) — [stream](http://41.205.93.154/BET-EN/index.m3u8) · [site](http://www.bet.com/)
+- 🔴 **BET** (720p) — [stream](http://40.160.24.52/BET_EAST/index.m3u8) · [site](http://www.bet.com/)
 - 🔴 **BET Cinema** — [stream](https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8) · [site](https://pluto.tv/live-tv/bet-cinema/details)
-- 🔴 **BET Soul** (576p) — [stream](http://206.212.244.63/21/index.m3u8) · [site](http://www.bet.com/)
+- 🔴 **BET Soul** (576p) — [stream](http://40.160.24.52/BET_SOUL/index.m3u8) · [site](http://www.bet.com/)
 
 ## Movies
 
@@ -355,33 +410,39 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 - 🟢 **Starz Comedy** (1080p) — [stream](http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8) · [site](https://www.starz.com/)
 - 🟢 **Starz Kids & Family** (1080p) — [stream](http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8) · [site](https://www.starz.com/)
 
+### MGM+ / Epix
+
+- 🔴 **MGM+** (1080p) — [stream](http://40.160.24.52/EPIX/index.m3u8) · [site](http://www.epix.com/)
+- 🔴 **MGM+ Drive-In** (720p) — [stream](http://40.160.24.52/EPIX_DRIVE-IN/index.m3u8) · [site](http://www.epix.com/)
+- 🔴 **MGM+ Hits** (720p) — [stream](http://40.160.24.52/EPIX_2/index.m3u8) · [site](http://www.epix.com/)
+
 ### Sony Movies
 
-- 🔴 **Sony Movies Latin America** (720p) — [stream](https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8)
+- 🔴 **Sony Movies Latin America** (720p) — [stream](http://40.160.24.55/SONY_MOVIES/index.m3u8)
 
 ## Kids
 
 ### Nick Jr
 
 - 🟢 **Nick Jr.** (1080p) — [stream](http://40.160.24.55/NICK_JR/index.m3u8) · [site](http://www.nickjr.com/)
-- 🟢 **Nick Jr. Latin America** (1080p) — [stream](http://179.60.51.134:8888/NICK-JR/index.m3u8) · [site](http://la.nickjr.tv/)
+- 🟢 **Nick Jr. Latin America** (1080p) — [stream](http://138.186.23.7:8082/NICKJR/index.m3u8) · [site](http://la.nickjr.tv/)
 - 🔴 **Nick Jr. Club** (720p) — [stream](https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8) · [site](https://pluto.tv/en/live-tv/nick-jr-club-1)
 - 🔴 **Nick Jr. Pluto TV** (720p) — [stream](https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8) · [site](https://pluto.tv/en/live-tv/nick-jr-pluto-tv-ptv1)
 
 ### Nicktoons
 
-- 🟢 **Nicktoons** (720p) — [stream](http://41.205.93.154/NICKTOONS/index.m3u8) · [site](http://nicktoons.nick.com/)
+- 🟢 **Nicktoons** (720p) — [stream](http://40.160.24.55/NICKTOONS/index.m3u8) · [site](http://nicktoons.nick.com/)
 
 ### TeenNick
 
-- 🟢 **TeenNick** (720p) — [stream](http://206.212.244.63/670/index.m3u8) · [site](http://www.teennick.com/)
+- 🟢 **TeenNick** (720p) — [stream](http://40.160.24.55/TEEN_NICK/index.m3u8) · [site](http://www.teennick.com/)
 
 ### Nickelodeon
 
 - 🟢 **Nickelodeon** (1080p) — [stream](http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8) · [site](http://www.nick.com/)
 - 🟢 **Nickelodeon Clasico** (720p) — [stream](https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8) · [site](https://pluto.tv/live-tv/nick-clasico/details)
 - 🟢 **Nickelodeon Classico** (720p) — [stream](https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8) · [site](https://pluto.tv/live-tv/nick-classico-ptv1/details)
-- 🟢 **Nickelodeon Latin America** (1080p) — [stream](http://179.60.51.134:8888/NICK/index.m3u8) · [site](http://nickelodeon.la/)
+- 🟢 **Nickelodeon Latin America** (1080p) — [stream](http://138.186.23.7:8082/NICK/index.m3u8) · [site](http://nickelodeon.la/)
 - 🔴 **Nickelodeon en espanol** — [stream](https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8) · [site](https://pluto.tv/live-tv/nick-en-espanol/details)
 - 🔴 **Nickelodeon Pluto TV** (720p) — [stream](https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8) · [site](https://pluto.tv/live-tv/nick-pluto-tv/details)
 - 🔴 **Nickelodeon Teen** (720p) — [stream](https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8) · [site](https://pluto.tv/live-tv/nick-teen-ptv1/details)
@@ -389,19 +450,19 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Disney Junior
 
-- 🟢 **Disney Junior** (1080i) — [stream](http://23.237.104.106:8080/USA_DISNEY_JUNIOR/index.m3u8) · [site](http://disney.go.com/disneyjunior/)
+- 🟢 **Disney Junior** (720p) — [stream](http://40.160.24.52/Disney_JR/index.m3u8) · [site](http://disney.go.com/disneyjunior/)
 
 ### Disney XD
 
-- 🟢 **Disney XD** (720p) — [stream](http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8) · [site](https://disneynow.com/all-shows/disney-xd)
+- 🟢 **Disney XD** (720p) — [stream](http://40.160.24.52/DISNEY_XD_HD/index.m3u8) · [site](https://disneynow.com/all-shows/disney-xd)
 
 ### Disney Channel
 
-- 🔴 **Disney Channel** (720p) — [stream](https://cors-proxy.cooks.fyi/http://212.5.144.156:8080/disney/index.m3u8) · [site](https://www.disney.com/)
+- 🔴 **Disney Channel** (720p) — [stream](http://206.212.244.63/650/index.m3u8) · [site](https://www.disney.com/)
 
 ### PBS Kids
 
-- 🟢 **PBS Kids** (720p) — [stream](https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8) · [site](https://pbskids.org/)
+- 🟢 **PBS Kids** (720p) — [stream](http://206.212.244.63/669/index.m3u8) · [site](https://pbskids.org/)
 - 🟢 **PBS Kids 24/7** (1080p) — [stream](http://206.212.244.63/672/index.m3u8)
 - 🟢 **PBS Kids Alaska** (1080p) — [stream](https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8)
 - 🟢 **PBS Kids Eastern/Central** (720p) — [stream](https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8) · [site](https://www.pbs.org/)
@@ -417,22 +478,22 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### History Channel
 
-- 🟢 **History** (720p) — [stream](http://206.212.244.63/91/index.m3u8) · [site](http://www.history.com/)
+- 🟢 **History** (720p) — [stream](http://40.160.24.53/HISTORY_CHANNEL/index.m3u8) · [site](http://www.history.com/)
 - 🟢 **History 2 Latin America** (1080p) — [stream](http://138.121.15.230:9002/HISTORY-2/index.m3u8) · [site](http://www.historyplay.tv/history-2)
 - 🟢 **History Latin America** (1080p) — [stream](http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8) · [site](https://www.historyplay.tv/)
 
 ### FYI
 
-- 🔴 **FYI** (720p) — [stream](http://185.246.209.113/FYIHD/index.m3u8) · [site](http://www.fyi.tv/)
+- 🔴 **FYI** (720p) — [stream](http://206.212.244.63/78/index.m3u8) · [site](http://www.fyi.tv/)
 
 ### National Geographic Wild
 
-- 🟢 **National Geographic Wild** (720p) — [stream](http://206.212.244.63/123/index.m3u8) · [site](http://channel.nationalgeographic.com/wild/)
+- 🟢 **National Geographic Wild** (720p) — [stream](http://40.160.24.53/NAT_GEO_WILD/index.m3u8) · [site](http://channel.nationalgeographic.com/wild/)
 
 ### National Geographic
 
-- 🔴 **National Geographic** (720p) — [stream](http://rezofoot.tv/NATIONAL-GEOGRAPHIC/index.m3u8) · [site](http://channel.nationalgeographic.com/)
-- 🔴 **National Geographic Latin America** (1080p) — [stream](http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/NatGeo.stream/playlist.m3u8) · [site](https://www.nationalgeographicla.com/)
+- 🔴 **National Geographic** (720p) — [stream](http://40.160.24.53/NAT_GEO/index.m3u8) · [site](http://channel.nationalgeographic.com/)
+- 🔴 **National Geographic Latin America** (1080p) — [stream](http://45.162.193.35/NATGEO/index.m3u8) · [site](https://www.nationalgeographicla.com/)
 
 ### Smithsonian Channel
 
@@ -442,7 +503,7 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Justice Central
 
-- 🟢 **Justice Central TV** (720p) — [stream](http://206.212.244.63/100/index.m3u8) · [site](https://entertainmentstudios.com/network/justicecentral-tv/)
+- 🟢 **Justice Central TV** (720p) — [stream](http://40.160.24.53/JUSTICE_CENTRAL/index.m3u8) · [site](https://entertainmentstudios.com/network/justicecentral-tv/)
 
 ### Tastemade
 
@@ -450,10 +511,6 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 - 🟢 **Tastemade en Espanol** (1080p) — [stream](https://tastemadees16us-xumo.amagi.tv/playlist.m3u8)
 - 🟢 **Tastemade Travel** (1080p) — [stream](https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8)
 - 🔴 **Tastemade** (1080p) — [stream](https://tmint-aus-samsungau.amagi.tv/playlist.m3u8) · [site](https://www.tastemade.com/)
-
-### Motor Trend
-
-- 🔴 **Motor Trend** (720p) — [stream](http://185.246.209.113/MotorTrendHD/index.m3u8) · [site](https://www.motortrend.com/)
 
 ### Love Nature
 
@@ -467,13 +524,17 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 - 🟢 **Ovation** (1080p) — [stream](http://40.160.24.55/OVATION/index.m3u8) · [site](https://www.ovationtv.com/)
 
+### UPtv
+
+- 🔴 **Up TV** (1080p) — [stream](http://40.160.24.55/Up_TV/index.m3u8) · [site](https://www.uptv.com/)
+
 ### Aspire TV
 
-- 🟢 **Aspire** (1080p) — [stream](http://206.212.244.63/10/index.m3u8) · [site](https://aspire.tv/)
+- 🟢 **Aspire** (1080p) — [stream](http://40.160.24.52/ASPIRE/index.m3u8) · [site](https://aspire.tv/)
 
 ### Cleo TV
 
-- 🟢 **Cleo TV** (720p) — [stream](http://206.212.244.63/38/index.m3u8) · [site](https://mycleo.tv/)
+- 🟢 **Cleo TV** (720p) — [stream](http://40.160.24.52/Cleo_TV/index.m3u8) · [site](https://mycleo.tv/)
 
 ### TV One
 
@@ -487,7 +548,7 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### MTV2
 
-- 🟢 **MTV2** (720p) — [stream](http://198.58.104.90:8989/mtv2/index.m3u8) · [site](http://mtv.com/mtv2)
+- 🟢 **MTV2** (1080p) — [stream](http://40.160.24.53/MTV2/index.m3u8) · [site](http://mtv.com/mtv2)
 
 ### MTV Classic
 
@@ -495,11 +556,11 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### MTV Live
 
-- 🟢 **MTV Live** (720p) — [stream](http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8) · [site](https://www.mtv.com/live)
+- 🟢 **MTV Live** (1080p) — [stream](http://40.160.24.53/MTV_LIVE/index.m3u8) · [site](https://www.mtv.com/live)
 
 ### MTV
 
-- 🟢 **MTV** (720p) — [stream](http://198.58.104.90:8989/mtv/index.m3u8) · [site](http://www.mtv.com/)
+- 🟢 **MTV** (720p) — [stream](http://40.160.24.53/MTV/index.m3u8) · [site](http://www.mtv.com/)
 - 🟢 **MTV Latin America** (1080p) — [stream](http://179.60.51.134:8888/MTV/index.m3u8) · [site](http://www.mtvla.com/)
 - 🔴 **MTV Are you the One?** — [stream](https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8) · [site](https://pluto.tv/en/live-tv/mtv-are-you-the-one-ptv1)
 - 🔴 **MTV Biggest Pop** (1080p) — [stream](https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8) · [site](https://pluto.tv/en/live-tv/mtv-biggest-pop)
@@ -529,7 +590,7 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### VH1
 
-- 🟢 **VH1** (720p) — [stream](http://rezofoot.tv/VH1/index.m3u8) · [site](https://www.vh1.com/)
+- 🟢 **VH1** (720p) — [stream](http://40.160.24.55/VH1/index.m3u8) · [site](https://www.vh1.com/)
 - 🟢 **VH1 Queens of Reality** — [stream](https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8) · [site](https://pluto.tv/live-tv/vh1-queens-of-reality/details)
 
 ### Vevo
@@ -565,43 +626,55 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Bounce TV
 
-- 🟢 **Bounce** (720p) — [stream](http://23.237.104.106:8080/USA_BOUNCE/index.m3u8) · [site](http://www.bouncetv.com/)
+- 🟢 **Bounce** (1080p) — [stream](http://40.160.24.58/BOUNCE_TV/index.m3u8) · [site](http://www.bouncetv.com/)
 - 🔴 **Bounce XL** (1080p) — [stream](https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8) · [site](https://pluto.tv/en/live-tv/bounce-xl)
 
 ### Grit
 
-- 🟢 **Grit** (720p) — [stream](http://206.212.244.63/83/index.m3u8) · [site](https://www.grittv.com/)
+- 🟢 **Grit** (1080p) — [stream](http://40.160.24.52/GRIT/index.m3u8) · [site](https://www.grittv.com/)
 - 🔴 **Grit Xtra** (1080p) — [stream](https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8) · [site](https://www.grittv.com/gritxtra)
 
 ### Laff
 
-- 🟢 **Laff** (720p) — [stream](http://206.212.244.63/101/index.m3u8) · [site](https://www.laff.com/)
+- 🟢 **Laff** (1080p) — [stream](http://40.160.24.53/LAFF_TV/index.m3u8) · [site](https://www.laff.com/)
 
 ### Comet
 
-- 🟢 **Comet** (1080p) — [stream](https://fast-channels.sinclairstoryline.com/COMET/index.m3u8) · [site](http://www.comettv.com/)
+- 🟢 **Comet** (1080p) — [stream](http://40.160.24.52/COMET/index.m3u8) · [site](http://www.comettv.com/)
 
 ### Charge!
 
-- 🟢 **Charge!** (1080p) — [stream](https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8) · [site](https://watchcharge.com/)
+- 🟢 **Charge!** (1080p) — [stream](http://40.160.24.52/CHARGE/index.m3u8) · [site](https://watchcharge.com/)
+
+### Dabl
+
+- 🔴 **Dabl** (720p) — [stream](http://40.160.24.56/DABL/index.m3u8) · [site](https://dabltvnetwork.com/)
 
 ### Start TV
 
-- 🟢 **Start TV** (720p) — [stream](http://206.212.244.63/150/index.m3u8) · [site](https://www.starttv.com/)
+- 🟢 **Start TV** (720p) — [stream](http://40.160.24.55/START_TV/index.m3u8) · [site](https://www.starttv.com/)
 
 ### MeTV
 
 - 🟢 **MeTV Toons** (720p) — [stream](http://206.212.244.63/112/index.m3u8) · [site](https://metvtoons.com/)
 - 🟢 **MeTV+** (720p) — [stream](http://206.212.244.63/111/index.m3u8) · [site](https://www.metv.com/)
-- 🔴 **MeTV** (720p) — [stream](https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8) · [site](https://www.metv.com/)
+- 🔴 **MeTV** (720p) — [stream](http://40.160.24.53/METV/index.m3u8) · [site](https://www.metv.com/)
+
+### Antenna TV
+
+- 🔴 **Antenna TV** (576p) — [stream](http://40.160.24.52/ANTENNA_TV/index.m3u8) · [site](https://antennatv.tv/)
 
 ### Cozi TV
 
-- 🟢 **Cozi TV** (720p) — [stream](http://206.212.244.63/49/index.m3u8) · [site](https://www.cozitv.com/)
+- 🟢 **Cozi TV** (1080p) — [stream](http://40.160.24.52/COZI_TV/index.m3u8) · [site](https://www.cozitv.com/)
 
 ### Heroes & Icons
 
 - 🟢 **Heroes & Icons** (720p) — [stream](http://206.212.244.63/88/index.m3u8) · [site](https://www.handitv.com/)
+
+### Catchy Comedy / Decades
+
+- 🔴 **Catchy Comedy** (720p) — [stream](http://40.160.24.52/DECADES/index.m3u8) · [site](http://catchycomedy.com/)
 
 ### Retro TV
 
@@ -609,11 +682,7 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Buzzr
 
-- 🟢 **Buzzr** (1080p) — [stream](http://206.212.244.63/27/index.m3u8) · [site](https://buzzrtv.com/)
-
-### Circle
-
-- 🟢 **Circle** (1080p) — [stream](https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8) · [site](https://www.circleallaccess.com/)
+- 🟢 **Buzzr** (1080p) — [stream](http://23.237.104.106:8080/USA_BUZZR/index.m3u8) · [site](https://buzzrtv.com/)
 
 ## Religious
 
@@ -636,7 +705,11 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### INSP
 
-- 🟢 **INSP** (720p) — [stream](http://206.212.244.63/95/index.m3u8) · [site](https://www.insp.com/)
+- 🟢 **INSP** (720p) — [stream](http://40.160.24.53/INSP/index.m3u8) · [site](https://www.insp.com/)
+
+### CTN
+
+- 🔴 **CTN** (720p) — [stream](https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966d29db50/index.m3u8) · [site](https://www.ctnonline.com/)
 
 ### 3ABN
 
@@ -659,11 +732,11 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### QVC
 
-- 🟢 **QVC** (720p) — [stream](https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8) · [site](https://www.qvc.com/)
+- 🟢 **QVC** (720p) — [stream](http://40.160.24.55/QVC/index.m3u8) · [site](https://www.qvc.com/)
 
 ### HSN
 
-- 🟢 **HSN** (720p) — [stream](https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8) · [site](https://www.hsn.com/)
+- 🟢 **HSN** (720p) — [stream](http://40.160.24.53/HSN/index.m3u8) · [site](https://www.hsn.com/)
 
 ### Jewelry Television
 
@@ -676,9 +749,13 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ## Spanish
 
+### Galavisión
+
+- 🔴 **Galavision** (1080p) — [stream](http://108.181.20.255:27347/livehttpplay?channel_id=23090) · [site](https://www.univision.com/galavision)
+
 ### Universo
 
-- 🔴 **NBC Universo** (720p) — [stream](https://streamvidex.qzz.io/videx/universo/index.m3u8) · [site](http://www.nbcuniverso.com/)
+- 🔴 **NBC Universo** (720p) — [stream](http://187.102.210.46/universo/index.m3u8) · [site](http://www.nbcuniverso.com/)
 
 ### Estrella TV
 
@@ -688,7 +765,8 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ### Pasiones
 
-- 🟢 **Pasiones Latin America** (1080p) — [stream](http://179.60.51.134:8888/PASIONES/index.m3u8) · [site](http://latam.tvpasiones.com/)
+- 🟢 **Pasiones Latin America** (1080p) — [stream](http://45.162.193.35/PASIONESHD/index.m3u8) · [site](http://latam.tvpasiones.com/)
+- 🔴 **Pasiones** (1080p) — [stream](http://190.61.43.123:8081/PasionesHD/index.m3u8) · [site](http://us.tvpasiones.com/)
 
 ### Canela TV
 
@@ -696,13 +774,13 @@ Generated 2026-07-16. Status: 🟢 live · 🔴 offline at last health check.
 
 ## Not available (no legal free stream found)
 
-- **News:** CNN, HLN, MSNBC, C-SPAN, The Weather Channel, USA Today, CNN en Español
-- **Sports:** ESPN2, ESPN Deportes, ESPN, FS2, Fox Soccer Plus, CBS Sports Network, Golf Channel, NFL RedZone, MLB Network, MAVTV, Sportsman Channel, World Fishing Network, PokerGO, SNY, YES Network, Marquee Sports, Monumental Sports
-- **Entertainment:** FXM, OWN, Syfy, TBS, TNT, truTV, Vice TV, WE tv, Hallmark Drama, gente (People en Español)
-- **Movies:** TCM, HBO, Cinemax, MGM+ / Epix, The Movie Channel, HDNet Movies, Cinemoi
+- **News:** CNN, HLN, MSNBC, The Weather Channel, USA Today, CNN en Español
+- **Sports:** ESPN2, ESPN, NFL RedZone, MAVTV, PokerGO, SNY, YES Network, Monumental Sports
+- **Entertainment:** OWN, Syfy, TBS, truTV, Vice TV, WE tv, Hallmark Drama, gente (People en Español)
+- **Movies:** TCM, HBO, Cinemax, The Movie Channel, HDNet Movies, Cinemoi
 - **Kids:** Cartoon Network, Boomerang, Universal Kids, Duck TV
-- **Lifestyle:** Discovery en Español, Discovery Familia, Discovery Life, Discovery Channel, Animal Planet, Science Channel, Investigation Discovery, American Heroes Channel, Destination America, TLC, HGTV, Food Network, Cooking Channel, Magnolia Network, Travel Channel, Military History, Crime & Investigation, Curiosity Channel, DIY Network, BBC Earth, UPtv
-- **Diginets:** ION Mystery, TBD, Dabl, Antenna TV, getTV, Movies!, Catchy Comedy / Decades, This TV, Rewind TV, Grio TV, Outlaw, Story Television, MyNetworkTV
-- **Religious:** God TV, CTN
+- **Lifestyle:** Discovery en Español, Discovery Familia, Discovery Life, Discovery Channel, Animal Planet, Science Channel, Investigation Discovery, American Heroes Channel, Destination America, TLC, HGTV, Food Network, Cooking Channel, Magnolia Network, Travel Channel, Military History, Crime & Investigation, Curiosity Channel, DIY Network, Motor Trend, BBC Earth
+- **Diginets:** ION Mystery, TBD, getTV, Movies!, This TV, Rewind TV, Grio TV, Circle, Outlaw, Story Television, MyNetworkTV
+- **Religious:** God TV
 - **Shopping:** ShopHQ
-- **Spanish:** Galavisión, Cine Latino, WAPA América
+- **Spanish:** Cine Latino, WAPA América

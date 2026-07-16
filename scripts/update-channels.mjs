@@ -48,31 +48,57 @@ for (const l of logos) {
   if (!prev || score > prev.score) logoByChannel.set(l.channel, { url: l.url, score });
 }
 
-// Best stream per channel: highest resolution; among ties prefer streams that
-// don't require custom headers (they play directly in browsers).
-const streamByChannel = new Map();
+// Rank streams per channel. Prefer 1080p-and-below (free 4K feeds are almost
+// always HEVC, which hls.js can't demux in browsers), then unknown quality,
+// then >1080p last. Among ties prefer streams without custom-header needs.
+// Keep up to 3 per channel so the player can fall through dead/unplayable ones.
+function streamScore(s) {
+  const h = QUALITY_RANK(s.quality);
+  const tier = h > 0 && h <= 1080 ? 2 : h === 0 ? 1 : 0;
+  const inTier = tier === 2 ? h : tier === 0 ? 5000 - h : 0;
+  const noHeaders = s.user_agent || s.referrer ? 0 : 1;
+  return tier * 1e6 + inTier * 10 + noHeaders;
+}
+
+const streamsByChannel = new Map();
 let orphanStreams = 0;
 for (const s of streams) {
   if (!s.channel || !s.url) { orphanStreams++; continue; }
-  const prev = streamByChannel.get(s.channel);
-  const needsHeaders = s.user_agent || s.referrer ? 0 : 1;
-  const score = QUALITY_RANK(s.quality) * 10 + needsHeaders;
-  if (!prev || score > prev.score) {
-    streamByChannel.set(s.channel, {
-      score,
+  if (!streamsByChannel.has(s.channel)) streamsByChannel.set(s.channel, []);
+  streamsByChannel.get(s.channel).push(s);
+}
+const streamByChannel = new Map();
+for (const [id, list] of streamsByChannel) {
+  list.sort((a, b) => streamScore(b) - streamScore(a));
+  const seen = new Set();
+  const picked = [];
+  for (const s of list) {
+    if (seen.has(s.url)) continue;
+    seen.add(s.url);
+    picked.push({
       url: s.url,
       quality: s.quality || null,
       user_agent: s.user_agent || null,
       referrer: s.referrer || null,
     });
+    if (picked.length === 3) break;
   }
+  streamByChannel.set(id, picked);
 }
 
+// Carry over health flags from a previous check-streams run when possible.
+let prevOk = new Map();
+try {
+  const prev = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+  if (prev.healthChecked) prevOk = new Map(prev.channels.filter((c) => 'ok' in c).map((c) => [c.id, c.ok]));
+} catch { /* first run */ }
+
 const out = [];
-for (const [id, stream] of streamByChannel) {
+for (const [id, picked] of streamByChannel) {
   const ch = channelById.get(id);
-  if (!ch || ch.is_nsfw || ch.closed) continue;
-  out.push({
+  if (!ch || ch.is_nsfw || ch.closed || !picked.length) continue;
+  const [primary, ...alts] = picked;
+  const entry = {
     id,
     name: ch.name,
     country: ch.country || 'INT',
@@ -80,11 +106,16 @@ for (const [id, stream] of streamByChannel) {
     network: ch.network || null,
     website: ch.website || null,
     logo: logoByChannel.get(id)?.url || null,
-    url: stream.url,
-    quality: stream.quality,
-    ua: stream.user_agent,
-    ref: stream.referrer,
-  });
+    url: primary.url,
+    quality: primary.quality,
+    ua: primary.user_agent,
+    ref: primary.referrer,
+  };
+  if (alts.length) {
+    entry.alts = alts.map((a) => ({ url: a.url, quality: a.quality, ua: a.user_agent, ref: a.referrer }));
+  }
+  if (prevOk.has(id)) entry.ok = prevOk.get(id);
+  out.push(entry);
 }
 out.sort((a, b) => a.name.localeCompare(b.name));
 
@@ -102,6 +133,7 @@ fs.writeFileSync(
   JSON.stringify({
     generated: new Date().toISOString(),
     source: 'https://github.com/iptv-org/iptv (publicly available streams)',
+    ...(prevOk.size ? { healthChecked: new Date().toISOString() } : {}),
     countries: countryList,
     categories: catList,
     channels: out,

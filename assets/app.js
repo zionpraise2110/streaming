@@ -4,7 +4,7 @@
 
   const PINNED = ['US', 'UK', 'CA'];
   const PAGE_SIZE = 60;
-  const DIRECT_TIMEOUT_MS = 12000;
+  const DIRECT_TIMEOUT_MS = 9000; // per-attempt watchdog; channels can have up to 6 attempts
 
   const $ = (id) => document.getElementById(id);
   const els = {
@@ -32,7 +32,8 @@
     byId: new Map(),
     countryName: new Map(),
     catName: new Map(),
-    view: 'home',          // home | favorites | recent | browse
+    cable: new Map(),      // id -> {brand, group} for official US cable channels
+    view: 'home',          // home | favorites | recent | cable | browse
     query: '',
     country: null,
     category: null,
@@ -52,6 +53,17 @@
     for (const c of state.data.channels) state.byId.set(c.id, c);
     for (const c of state.data.countries) state.countryName.set(c.code, c);
     for (const c of state.data.categories) state.catName.set(c.id, c.name);
+    // Optional US Cable overlay (scripts/extract-us-cable.mjs). Only channels
+    // flagged official (network-run FAST/OTA/public feeds) power the section.
+    try {
+      const cres = await fetch('data/us-cable.json');
+      if (cres.ok) {
+        const cable = await cres.json();
+        for (const c of cable.channels) {
+          if (c.official && state.byId.has(c.id)) state.cable.set(c.id, c);
+        }
+      }
+    } catch { /* section simply stays hidden */ }
   }
 
   /* ---------------- filtering ---------------- */
@@ -75,12 +87,20 @@
     } else if (state.view === 'recent') {
       const order = new Map(store.recents.map((id, i) => [id, i]));
       list = list.filter((c) => order.has(c.id)).sort((a, b) => order.get(a.id) - order.get(b.id));
+    } else if (state.view === 'cable') {
+      const GROUP_ORDER = ['News', 'Sports', 'Entertainment', 'Movies', 'Kids', 'Lifestyle', 'Music', 'Diginets', 'Religious', 'Shopping', 'Spanish'];
+      list = list.filter((c) => state.cable.has(c.id)).sort((a, b) => {
+        const ca = state.cable.get(a.id), cb = state.cable.get(b.id);
+        return GROUP_ORDER.indexOf(ca.group) - GROUP_ORDER.indexOf(cb.group)
+          || ca.brand.localeCompare(cb.brand)
+          || a.name.localeCompare(b.name);
+      });
     }
     if (state.country) list = list.filter((c) => c.country === state.country);
     if (state.category) list = list.filter((c) => c.categories.includes(state.category));
     if (q) list = list.filter((c) => c.name.toLowerCase().includes(q) || (c.network || '').toLowerCase().includes(q));
     // Verified-online channels first, dead ones last (stable within groups).
-    if (hasHealth() && state.view !== 'recent') {
+    if (hasHealth() && state.view !== 'recent' && state.view !== 'cable') {
       const rank = (c) => (c.ok === true ? 0 : c.ok === false ? 2 : 1);
       list = list.map((c, i) => [rank(c), i, c])
         .sort((a, b) => a[0] - b[0] || a[1] - b[1])
@@ -132,6 +152,7 @@
     const parts = [];
     if (state.view === 'favorites') parts.push('Favorites');
     else if (state.view === 'recent') parts.push('Recently watched');
+    else if (state.view === 'cable') parts.push('📺 US Cable');
     if (state.country) parts.push(`${flagOf(state.country)} ${state.countryName.get(state.country)?.name || state.country}`);
     if (state.category) parts.push(state.catName.get(state.category) || state.category);
     if (state.query.trim()) parts.push(`“${state.query.trim()}”`);
@@ -168,6 +189,7 @@
       rowHtml('🕘 Recently watched',
         chans.filter((c) => recentOrder.has(c.id)).sort((a, b) => recentOrder.get(a.id) - recentOrder.get(b.id)),
         { view: 'recent' }),
+      rowHtml('📺 US Cable', shuffle(chans.filter((c) => state.cable.has(c.id) && c.ok !== false)), { view: 'cable' }),
       rowHtml('🇺🇸 United States', shuffle(byCountry('US')), { country: 'US' }),
       rowHtml('🇬🇧 United Kingdom', shuffle(byCountry('UK')), { country: 'UK' }),
       rowHtml('🇨🇦 Canada', shuffle(byCountry('CA')), { country: 'CA' }),
@@ -194,7 +216,10 @@
     const chips = [];
     if (state.country) chips.push({ k: 'country', label: `${flagOf(state.country)} ${state.countryName.get(state.country)?.name || state.country}` });
     if (state.category) chips.push({ k: 'category', label: state.catName.get(state.category) || state.category });
-    if (state.view === 'favorites' || state.view === 'recent') chips.push({ k: 'view', label: state.view === 'favorites' ? '❤️ Favorites' : '🕘 Recent' });
+    if (state.view === 'favorites' || state.view === 'recent' || state.view === 'cable') {
+      const labels = { favorites: '❤️ Favorites', recent: '🕘 Recent', cable: '📺 US Cable' };
+      chips.push({ k: 'view', label: labels[state.view] });
+    }
     els.activeFilters.classList.toggle('hidden', !chips.length);
     els.activeFilters.innerHTML = chips
       .map((c) => `<button class="filter-chip" data-clear="${c.k}">${c.label} ✕</button>`)
@@ -313,8 +338,14 @@
     recents.unshift(ch.id);
     store.recents = recents;
 
-    // Streams that require custom headers can only work through the proxy.
-    const attempts = ch.ua || ch.ref ? [proxied(ch)] : [ch.url, proxied(ch)];
+    // Try every known source for the channel: direct first (when the stream
+    // doesn't demand custom headers), then through the compatibility proxy.
+    const sources = [{ url: ch.url, ua: ch.ua, ref: ch.ref }, ...(ch.alts || [])];
+    const attempts = [];
+    for (const s of sources) {
+      if (!s.ua && !s.ref) attempts.push(s.url);
+      attempts.push(proxied(s));
+    }
     tryPlay(ch, attempts, 0);
   }
 
@@ -327,7 +358,7 @@
         Try another channel, or refresh the catalog with <code>node scripts/update-channels.mjs</code>.`);
       return;
     }
-    setStatus(i === 0 ? '📡 Tuning in…' : '🔁 Retrying through compatibility proxy…');
+    setStatus(i === 0 ? '📡 Tuning in…' : `🔁 Trying another source (${i + 1}/${attempts.length})…`);
     const src = attempts[i];
     const giveUp = setTimeout(() => {
       if (token === state.playToken) tryPlay(ch, attempts, i + 1);
@@ -454,7 +485,13 @@
   /* ---------------- boot ---------------- */
 
   loadData()
-    .then(() => { buildSidebar(); wireEvents(); render(); })
+    .then(() => {
+      if (state.cable.size) {
+        $('cable-link').classList.remove('hidden');
+        $('cable-count').textContent = state.cable.size;
+      }
+      buildSidebar(); wireEvents(); render();
+    })
     .catch((err) => {
       els.rows.innerHTML = `<div class="empty"><p>⚠️ ${escapeHtml(err.message)}</p></div>`;
     });
