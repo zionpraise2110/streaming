@@ -1,0 +1,110 @@
+
+Building it now. Plan: the extract script will also emit a machine-readable data/us-cable.json with an official flag (Pluto TV feeds, network-run FAST channels, diginets, news streams — the legit subset), and the app gets a "📺 US Cable" home row plus a dedicated sidebar view, showing only official + live channels.
+
+First, the data side:
+
+
+Edited extract-us-cable.mjs, ran 2 commands
++48
+-0
+136 official channels across all groups — a solid lineup. Now wiring the app:
+
+
+Edited 2 files
++14
+-1
+Now the cable view filtering with brand-grouped sorting:
+
+Edited
+app.js
++9
+-1
+Now the grid title, filter chip, home row, and sidebar count:
+
+Edited
+app.js
++13
+-2
+Reloading the preview to verify the section:
+
+
+Edited extract-us-cable.mjs, ran a command, used 8 tools
++5
+-1
+That stream went stale since the health check (churn happens). Trying the next cable channel to confirm the section plays:
+
+
+Ran 3 commands, edited update-channels.mjs, used 6 tools
++49
+-17
+Now the player-side multi-source fallback:
+
+Edited
+app.js
++10
+-4
+Now regenerate the catalog with fresh data and the new stream selection (health flags carry over):
+
+
+Ran 2 commands
+The primary is now Bloomberg's own official 1080p feed from bloomberg.com — exactly the fix. Reloading and testing in the app:
+
+
+Used 3 tools
+Bloomberg TV playing at 1920×1080. Now the other earlier failure, ABC News Live:
+
+Used Claude Preview: preview eval
+ABC News Live playing too — the multi-source fallback found a working feed. Grabbing proof of the cable section, then shipping it all to GitHub:
+
+
+Ran a command, used 2 tools
+The embedded double-quotes broke PowerShell's argument passing — retrying without them:
+
+Committed
+e3d96a5
+
+Saved a memory
+The US Cable section is live, verified playing, and pushed to GitHub (commit e3d96a5).
+
+What you got:
+
+"📺 US Cable" row on the home page (right after Recently Watched) plus a dedicated sidebar view with 99 live channels, organized like a real cable lineup: News → Sports → Entertainment → Kids → Lifestyle → Music → Diginets → Religious → Shopping. Only the ~126 channels flagged official (network-run FAST, OTA and public feeds) power the section — the questionable premium-brand re-streams stay out of it.
+The screenshot above shows it: ABC News Live, AccuWeather, Bloomberg, and the CBS News city channels, all with live badges.
+Building this also surfaced and fixed a real platform bug worth knowing about: ABC News Live and Bloomberg were failing even though their streams were healthy. The cause was HEVC (H.265) video — free 4K feeds are almost always HEVC, hls.js can't demux it in browsers, and my catalog builder was preferring the highest-resolution stream. Two fixes now in place:
+
+The catalog prefers ≤1080p primaries and keeps up to 3 alternate stream URLs per channel — Bloomberg's primary is now Bloomberg's own official 1080p feed instead of a 4K Samsung TV Plus feed.
+The player falls through every source (direct → proxy, source by source, with "Trying another source 2/6…" status) instead of giving up after one stream.
+Verified end-to-end: Bloomberg TV now plays at 1920×1080 and ABC News Live at 684p via fallback — both channels that were dead before the fix. The catalog refresh also grew the platform to 10,275 channels (US now 1,790), and health flags survive rebuilds so you don't need to re-probe after every refresh.
+
+can you start this project again so i can see all the channels that are live and playing back, and also tell me where these files are located on my computer
+
+Starting it up now:
+
+
+StreamPulse — Free Live TV from Around the World
+localhost:8787 · Opened in Browser
+
+Used 6 tools
+StreamPulse is running. Open it at http://localhost:8787 — in the preview pane here or any browser on your PC. The app loaded with the US Cable row up top (Daystar, TBN, PBS Kids, Smithsonian, Vevo, Bloomberg Originals, Newsmax, Bounce, INSP… all badged "live").
+
+To see only what's live: that's already the default — the "Hide offline channels" toggle in the left sidebar is on, so every channel you see carries a green live badge and plays. Click any card to watch; "📺 US Cable" in the sidebar shows the ~99 live cable-brand channels, and the country/category lists show live counts (US ≈ 1,257).
+
+Where everything lives on your computer — the whole project is one folder: C:\Users\Lawrenzo\streampulse
+
+Location	What it is
+index.html, assets\app.js, assets\styles.css	The web app — UI, player, search, favorites
+server.mjs	The server — run node server.mjs to start the app yourself
+data\channels.json	The full catalog — 10,275 channels with stream URLs and live/offline flags
+data\us-cable.json, data\us-cable-channels.md / .csv	The US cable-lineup extraction and reports
+data\us-channels.md / .csv	The full US channel list with links
+scripts\update-channels.mjs	Refreshes the catalog from iptv-org
+scripts\check-streams.mjs	Probes all streams and marks live/offline
+scripts\extract-us-cable.mjs, scripts\export-list.mjs	Cable matcher and per-country list exporter
+The same files are also on GitHub at https://github.com/zionpraise2110/streaming, so git clone + node server.mjs recreates it on any machine with Node.
+
+To start it yourself anytime without me:
+
+then open http://localhost:8787. Worth doing weekly: run update-channels.mjs then check-streams.mjs (about 10 minutes) so the live badges stay accurate.
+
+
+
