@@ -1,0 +1,108 @@
+{
+  "note": "Hand-curated channels merged into the catalog by scripts/update-channels.mjs. Use for verified streams the iptv-org join misses (e.g. streams with no channel id). Each entry may carry `alts` as fallback sources.",
+  "channels": [
+    {
+      "id": "CNNHeadlines.us",
+      "name": "CNN Headlines",
+      "country": "US",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://pluto.tv/us/live-tv/5421f71da6af422839419cb3",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+      "url": "https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8",
+      "quality": null,
+      "alts": [{ "url": "https://jmp2.uk/plu-66c45c274f25dd00092739ee.m3u8" }]
+    },
+    {
+      "id": "CNNHeadlinesInternational.us",
+      "name": "CNN Headlines International",
+      "country": "US",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://pluto.tv",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+      "url": "https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8",
+      "quality": null,
+      "alts": [
+        { "url": "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8" },
+        { "url": "https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8" },
+        { "url": "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8" },
+        { "url": "https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8" }
+      ]
+    },
+    {
+      "id": "CNNNoticias.us",
+      "name": "CNN Noticias",
+      "country": "US",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://pluto.tv/us/live-tv/673248f9030a2c0008033af8",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+      "url": "https://jmp2.uk/plu-673248f9030a2c0008033af8.m3u8",
+      "quality": null
+    },
+    {
+      "id": "CNNOriginals.us",
+      "name": "CNN Originals",
+      "country": "US",
+      "categories": ["documentary", "news"],
+      "network": "CNN",
+      "website": "https://pluto.tv/us/live-tv/66e0b4536ad04d0008fff4b2",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+      "url": "https://jmp2.uk/plu-66e0b4536ad04d0008fff4b2.m3u8",
+      "quality": null
+    },
+    {
+      "id": "CNNInternational.us",
+      "name": "CNN International",
+      "country": "US",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://edition.cnn.com/",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/CNN.png",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "CNNPrimaNews.cz",
+      "name": "CNN Prima News",
+      "country": "CZ",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://cnn.iprima.cz/",
+      "url": "http://88.212.15.19/live/test_cnn_pirma_news/playlist.m3u8",
+      "quality": "1080p",
+      "alts": [{ "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews" }]
+    },
+    {
+      "id": "A2CNN.al",
+      "name": "A2 CNN",
+      "country": "AL",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://a2news.com/",
+      "url": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "CNNIndonesia.id",
+      "name": "CNN Indonesia",
+      "country": "ID",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://www.cnnindonesia.com/tv",
+      "url": "http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "CNNBrasil.br",
+      "name": "CNN Brasil",
+      "country": "BR",
+      "categories": ["news"],
+      "network": "CNN",
+      "website": "https://www.cnnbrasil.com.br/aovivo/",
+      "url": "https://ythls.armelin.one/channel/UCvdwhh_fDyWccR42-rReZLw.m3u8",
+      "quality": "1080p"
+    }
+  ]
+}

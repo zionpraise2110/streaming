@@ -250,6 +250,9 @@ const BRAND_OFFICIAL = new Set([
   'Newsmax', 'NewsNation', 'Cheddar News', 'AccuWeather', 'WeatherNation',
   'Court TV', 'Law&Crime', 'Scripps News', 'USA Today', 'Bloomberg',
   'BBC News / BBC America',
+  // CNN's own free feeds: Pluto TV FAST channels + CNN International on
+  // CNN's own CDN. (The US domestic cable feed has no free stream.)
+  'CNN',
   // Sports FAST
   'CBS Sports HQ', 'NFL Channel (FAST)', 'Stadium', 'FanDuel TV / TVG', 'Billiard TV',
   // Entertainment FAST

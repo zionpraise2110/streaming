@@ -117,6 +117,40 @@ for (const [id, picked] of streamByChannel) {
   if (prevOk.has(id)) entry.ok = prevOk.get(id);
   out.push(entry);
 }
+// Merge hand-curated channels (data/extra-channels.json). These cover verified
+// streams the iptv-org join misses — notably official FAST feeds whose stream
+// entries carry no channel id and are dropped above. Curated entries win.
+let extraCount = 0;
+try {
+  const extraPath = path.join(ROOT, 'data', 'extra-channels.json');
+  const extra = JSON.parse(fs.readFileSync(extraPath, 'utf8'));
+  const byId = new Map(out.map((c, i) => [c.id, i]));
+  for (const e of extra.channels || []) {
+    if (!e.id || !e.url) continue;
+    const entry = {
+      id: e.id,
+      name: e.name,
+      country: e.country || 'INT',
+      categories: e.categories || [],
+      network: e.network || null,
+      website: e.website || null,
+      logo: e.logo || logoByChannel.get(e.id)?.url || null,
+      url: e.url,
+      quality: e.quality || null,
+      ua: e.ua || null,
+      ref: e.ref || null,
+      curated: true,
+    };
+    if (e.alts?.length) entry.alts = e.alts;
+    if (prevOk.has(e.id)) entry.ok = prevOk.get(e.id);
+    if (byId.has(e.id)) out[byId.get(e.id)] = entry;
+    else out.push(entry);
+    extraCount++;
+  }
+} catch (err) {
+  if (err.code !== 'ENOENT') console.warn('extra-channels.json:', err.message);
+}
+
 out.sort((a, b) => a.name.localeCompare(b.name));
 
 const usedCountries = new Set(out.map((c) => c.country));
@@ -144,6 +178,7 @@ const byCountry = {};
 for (const c of out) byCountry[c.country] = (byCountry[c.country] || 0) + 1;
 const top = Object.entries(byCountry).sort((a, b) => b[1] - a[1]).slice(0, 15);
 console.log(`\nWrote ${out.length} playable channels across ${usedCountries.size} countries -> ${OUT}`);
+if (extraCount) console.log(`(merged ${extraCount} curated channels from data/extra-channels.json)`);
 console.log(`US: ${byCountry.US || 0}  UK: ${byCountry.UK || 0}  Canada: ${byCountry.CA || 0}`);
 console.log('Top countries:', top.map(([k, v]) => `${k}:${v}`).join('  '));
 console.log(`(skipped ${orphanStreams} streams with no channel metadata)`);

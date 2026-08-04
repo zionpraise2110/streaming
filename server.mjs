@@ -95,19 +95,36 @@ async function handleProxy(req, res, query) {
 
   const ctype = (upstream.headers.get('content-type') || '').toLowerCase();
   const finalUrl = upstream.url || target;
-  const isPlaylist =
+  const pathname = new URL(finalUrl).pathname;
+
+  // Only *candidates* — the body is what decides. CDNs routinely serve HLS
+  // encryption keys (raw 16-byte binaries) as application/vnd.apple.mpegurl;
+  // rewriting one as text corrupts it and every segment fails to decrypt.
+  const maybePlaylist =
     ctype.includes('mpegurl') ||
     ctype.includes('vnd.apple') ||
-    /\.m3u8?(\?|$)/i.test(new URL(finalUrl).pathname);
+    /\.m3u8?(\?|$)/i.test(pathname);
 
-  if (isPlaylist) {
-    const text = await upstream.text();
-    res.writeHead(200, {
+  if (maybePlaylist && !/\.key(\?|$)/i.test(pathname)) {
+    const buf = Buffer.from(await upstream.arrayBuffer());
+    // A real playlist always begins with the #EXTM3U tag (after any BOM).
+    const head = buf.subarray(0, 16).toString('utf8').replace(/^﻿/, '').trimStart();
+    if (head.startsWith('#EXTM3U')) {
+      res.writeHead(200, {
+        ...cors,
+        'Content-Type': 'application/vnd.apple.mpegurl',
+        'Cache-Control': 'no-store',
+      });
+      return res.end(rewritePlaylist(buf.toString('utf8'), finalUrl, ua, ref));
+    }
+    // Not actually a playlist — pass the bytes through untouched.
+    res.writeHead(upstream.status, {
       ...cors,
-      'Content-Type': 'application/vnd.apple.mpegurl',
+      'Content-Type': ctype || 'application/octet-stream',
+      'Content-Length': buf.length,
       'Cache-Control': 'no-store',
     });
-    return res.end(rewritePlaylist(text, finalUrl, ua, ref));
+    return res.end(buf);
   }
 
   const passthrough = {
@@ -115,8 +132,13 @@ async function handleProxy(req, res, query) {
     'Content-Type': ctype || 'application/octet-stream',
     'Cache-Control': 'no-store',
   };
+  // fetch() transparently decompresses gzip/br responses, so the upstream
+  // Content-Length describes the *compressed* size and no longer matches the
+  // bytes we forward. Copying it makes Node truncate/kill the connection.
+  // Only pass it through when the upstream body was not encoded.
+  const encoding = (upstream.headers.get('content-encoding') || '').toLowerCase();
   const len = upstream.headers.get('content-length');
-  if (len) passthrough['Content-Length'] = len;
+  if (len && (!encoding || encoding === 'identity')) passthrough['Content-Length'] = len;
   const crange = upstream.headers.get('content-range');
   if (crange) passthrough['Content-Range'] = crange;
   res.writeHead(upstream.status, passthrough);

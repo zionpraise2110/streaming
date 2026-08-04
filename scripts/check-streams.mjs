@@ -2,7 +2,10 @@
 // Probes every stream in data/channels.json and stamps each channel with
 // ok: true/false so the UI can hide dead channels. Run after update-channels.
 //
-// Usage: node scripts/check-streams.mjs [concurrency]   (default 100)
+// Usage: node scripts/check-streams.mjs [concurrency] [nameFilter]
+//   concurrency — parallel probes (default 100)
+//   nameFilter  — optional regex; probe only channels whose name matches,
+//                 leaving every other channel's existing flag untouched
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,11 +18,29 @@ const TIMEOUT_MS = 10000;
 const DEFAULT_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
 
-const catalog = JSON.parse(fs.readFileSync(CATALOG, 'utf8'));
-const channels = catalog.channels;
-console.log(`Probing ${channels.length} streams (concurrency ${CONCURRENCY}, timeout ${TIMEOUT_MS / 1000}s)...`);
+const FILTER = process.argv[3] ? new RegExp(process.argv[3], 'i') : null;
 
+const catalog = JSON.parse(fs.readFileSync(CATALOG, 'utf8'));
+const channels = FILTER ? catalog.channels.filter((c) => FILTER.test(c.name)) : catalog.channels;
+if (FILTER && !channels.length) {
+  console.error(`No channels match /${FILTER.source}/`);
+  process.exit(1);
+}
+console.log(
+  `Probing ${channels.length}${FILTER ? ` channels matching /${FILTER.source}/` : ''} streams ` +
+  `(concurrency ${CONCURRENCY}, timeout ${TIMEOUT_MS / 1000}s)...`
+);
+
+// A channel counts as alive if ANY of its sources responds with playable data.
 async function probe(ch) {
+  const sources = [{ url: ch.url, ua: ch.ua, ref: ch.ref }, ...(ch.alts || [])];
+  for (const s of sources) {
+    if (await probeOne(s)) return true;
+  }
+  return false;
+}
+
+async function probeOne(ch) {
   if (!/^https?:\/\//i.test(ch.url)) return false; // browsers can't play rtmp/udp anyway
   const headers = { 'User-Agent': ch.ua || DEFAULT_UA, Accept: '*/*' };
   if (ch.ref) headers.Referer = ch.ref;
@@ -70,11 +91,16 @@ async function worker() {
 
 await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-catalog.healthChecked = new Date().toISOString();
+if (!FILTER) catalog.healthChecked = new Date().toISOString();
+else catalog.healthChecked = catalog.healthChecked || new Date().toISOString();
 fs.writeFileSync(CATALOG, JSON.stringify(catalog));
 
-const byCountry = {};
-for (const c of channels) if (c.ok) byCountry[c.country] = (byCountry[c.country] || 0) + 1;
 console.log(`\nDone in ${Math.round((Date.now() - started) / 1000)}s.`);
 console.log(`Alive: ${alive}/${channels.length} (${Math.round((alive / channels.length) * 100)}%)`);
-console.log(`Alive by pinned country — US: ${byCountry.US || 0}  UK: ${byCountry.UK || 0}  CA: ${byCountry.CA || 0}`);
+if (FILTER) {
+  for (const c of channels) console.log(`  ${c.ok ? 'LIVE' : 'DEAD'}  ${c.country.padEnd(3)} ${c.name}`);
+} else {
+  const byCountry = {};
+  for (const c of catalog.channels) if (c.ok) byCountry[c.country] = (byCountry[c.country] || 0) + 1;
+  console.log(`Alive by pinned country — US: ${byCountry.US || 0}  UK: ${byCountry.UK || 0}  CA: ${byCountry.CA || 0}`);
+}

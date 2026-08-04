@@ -300,6 +300,15 @@
 
   /* ---------------- player ---------------- */
 
+  // Hosts that never send Access-Control-Allow-Origin, so a direct browser
+  // fetch is guaranteed to fail. Going straight to the proxy saves ~10s of
+  // hls.js retries per attempt.
+  const PROXY_ONLY_HOSTS = /(^|\.)(pluto\.tv|plutotv\.net|jmp2\.uk|warnermediacdn\.com|turnerlive\.[^/]*|akamaized\.net)$/i;
+
+  function needsProxy(url) {
+    try { return PROXY_ONLY_HOSTS.test(new URL(url).hostname); } catch { return false; }
+  }
+
   function proxied(ch) {
     let u = `/proxy?url=${encodeURIComponent(ch.url)}`;
     if (ch.ua) u += `&ua=${encodeURIComponent(ch.ua)}`;
@@ -340,10 +349,12 @@
 
     // Try every known source for the channel: direct first (when the stream
     // doesn't demand custom headers), then through the compatibility proxy.
+    // Hosts known to omit CORS headers skip straight to the proxy so we don't
+    // burn seconds on an attempt that can never succeed.
     const sources = [{ url: ch.url, ua: ch.ua, ref: ch.ref }, ...(ch.alts || [])];
     const attempts = [];
     for (const s of sources) {
-      if (!s.ua && !s.ref) attempts.push(s.url);
+      if (!s.ua && !s.ref && !needsProxy(s.url)) attempts.push(s.url);
       attempts.push(proxied(s));
     }
     tryPlay(ch, attempts, 0);
@@ -372,6 +383,10 @@
         maxBufferLength: 20,
         manifestLoadingTimeOut: DIRECT_TIMEOUT_MS - 2000,
         levelLoadingTimeOut: DIRECT_TIMEOUT_MS - 2000,
+        // Fail over to the next source immediately instead of retrying a
+        // source that is down or CORS-blocked.
+        manifestLoadingMaxRetry: 0,
+        levelLoadingMaxRetry: 1,
       });
       state.hls = hls;
       hls.on(Hls.Events.ERROR, (_e, data) => {
