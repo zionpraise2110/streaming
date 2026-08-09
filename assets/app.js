@@ -72,10 +72,14 @@
 
   // The working set: everything, minus dead channels when the toggle is on.
   // Favorites/recents are exempt so a temporarily-down favorite doesn't vanish.
+  // `live: false` marks streams that respond fine but serve looping recordings
+  // (see scripts/check-live.mjs) — always hidden, since showing a 10-minute
+  // reel as a live channel is worse than not listing it at all.
   function pool() {
-    if (!hasHealth() || !store.hideOffline) return state.data.channels;
+    const real = state.data.channels.filter((c) => c.live !== false);
+    if (!hasHealth() || !store.hideOffline) return real;
     const favs = store.favs;
-    return state.data.channels.filter((c) => c.ok !== false || favs.has(c.id));
+    return real.filter((c) => c.ok !== false || favs.has(c.id));
   }
 
   function applyFilters() {

@@ -284,7 +284,8 @@ const isOfficial = (brand, name) =>
   !NAME_EXCLUDE.some((re) => re.test(name));
 
 const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channels.json'), 'utf8'));
-const us = cat.channels.filter((c) => c.country === 'US');
+// Exclude channels flagged as looping recordings by scripts/check-live.mjs.
+const us = cat.channels.filter((c) => c.country === 'US' && c.live !== false);
 
 // Assign each channel to the brand with the longest pattern match.
 const matches = new Map(); // brand -> channels

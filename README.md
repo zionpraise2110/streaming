@@ -33,7 +33,19 @@ node scripts/check-streams.mjs          # probes all ~10k streams, takes a few m
 node scripts/check-streams.mjs 20 CNN   # probe only channels matching a regex
 ```
 
-Stamps every channel with `ok: true/false`. The UI then shows **live** badges on verified channels, dims dead ones, sorts live-first, and gains a "Hide offline channels" toggle (on by default; favorites are never hidden). Run it after every catalog refresh — `update-channels.mjs` resets the flags.
+Stamps every channel with `ok: true/false`.
+
+## Catch fake-live channels
+
+```bash
+node scripts/check-live.mjs           # scan everything
+node scripts/check-live.mjs CNN       # scan channels matching a regex
+node scripts/check-live.mjs . --fix   # mark offenders live:false in the catalog
+```
+
+A stream can return perfectly healthy bytes and still be a **looping recording** — health checks cannot see the difference. Broadcasters serve these "slates" to unauthenticated or out-of-region viewers, and they look live until you notice the same footage every time you tune in. This script reads the playlist itself and flags three tells: `#EXT-X-ENDLIST` (a finite asset — never present on a live stream), a `PROGRAM-DATE-TIME` hours or days behind the wall clock, and a segment window that never advances between polls. Channels marked `live: false` are hidden from the app entirely.
+
+Run it after `check-streams.mjs`. Both flags survive catalog rebuilds. The UI then shows **live** badges on verified channels, dims dead ones, sorts live-first, and gains a "Hide offline channels" toggle (on by default; favorites are never hidden). Run it after every catalog refresh — `update-channels.mjs` resets the flags.
 
 ## How playback works
 

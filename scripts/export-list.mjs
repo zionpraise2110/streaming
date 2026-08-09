@@ -12,7 +12,9 @@ const CC = (process.argv[2] || 'US').toUpperCase();
 const LIVE_ONLY = (process.argv[3] || '').toLowerCase() === 'live';
 
 const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channels.json'), 'utf8'));
-let chans = cat.channels.filter((c) => c.country === CC);
+// `live: false` = responds fine but serves a looping recording (check-live.mjs).
+// Never list those as live channels.
+let chans = cat.channels.filter((c) => c.country === CC && c.live !== false);
 if (LIVE_ONLY) chans = chans.filter((c) => c.ok !== false);
 if (!chans.length) {
   console.error(`No channels for country code ${CC}`);

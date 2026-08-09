@@ -86,11 +86,14 @@ for (const [id, list] of streamsByChannel) {
   streamByChannel.set(id, picked);
 }
 
-// Carry over health flags from a previous check-streams run when possible.
+// Carry over flags from previous check-streams / check-live runs when possible:
+// `ok` = the stream responds, `live` = it isn't a looping recording.
 let prevOk = new Map();
+let prevLive = new Map();
 try {
   const prev = JSON.parse(fs.readFileSync(OUT, 'utf8'));
   if (prev.healthChecked) prevOk = new Map(prev.channels.filter((c) => 'ok' in c).map((c) => [c.id, c.ok]));
+  prevLive = new Map(prev.channels.filter((c) => 'live' in c).map((c) => [c.id, c.live]));
 } catch { /* first run */ }
 
 const out = [];
@@ -115,6 +118,7 @@ for (const [id, picked] of streamByChannel) {
     entry.alts = alts.map((a) => ({ url: a.url, quality: a.quality, ua: a.user_agent, ref: a.referrer }));
   }
   if (prevOk.has(id)) entry.ok = prevOk.get(id);
+  if (prevLive.has(id)) entry.live = prevLive.get(id);
   out.push(entry);
 }
 // Merge hand-curated channels (data/extra-channels.json). These cover verified
@@ -143,6 +147,7 @@ try {
     };
     if (e.alts?.length) entry.alts = e.alts;
     if (prevOk.has(e.id)) entry.ok = prevOk.get(e.id);
+    if (prevLive.has(e.id)) entry.live = prevLive.get(e.id);
     if (byId.has(e.id)) out[byId.get(e.id)] = entry;
     else out.push(entry);
     extraCount++;

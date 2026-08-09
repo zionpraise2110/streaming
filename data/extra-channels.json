@@ -1,5 +1,5 @@
 {
-  "note": "Hand-curated channels merged into the catalog by scripts/update-channels.mjs. Use for verified streams the iptv-org join misses (e.g. streams with no channel id). Each entry may carry `alts` as fallback sources.",
+  "note": "Hand-curated channels merged into the catalog by scripts/update-channels.mjs. Use for verified streams the iptv-org join misses (e.g. streams with no channel id). Each entry may carry `alts` as fallback sources. Verify additions with scripts/check-live.mjs — a stream can serve healthy bytes and still be a looping recording. CNN International was removed for exactly that reason: warnermediacdn's cnngo/cnn_slate feed carries EXT-X-ENDLIST and a 15-day-stale timestamp, i.e. a 10-minute reel on repeat, not the live channel.",
   "channels": [
     {
       "id": "CNNHeadlines.us",
@@ -51,17 +51,6 @@
       "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
       "url": "https://jmp2.uk/plu-66e0b4536ad04d0008fff4b2.m3u8",
       "quality": null
-    },
-    {
-      "id": "CNNInternational.us",
-      "name": "CNN International",
-      "country": "US",
-      "categories": ["news"],
-      "network": "CNN",
-      "website": "https://edition.cnn.com/",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/CNN.png",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8",
-      "quality": "720p"
     },
     {
       "id": "CNNPrimaNews.cz",
