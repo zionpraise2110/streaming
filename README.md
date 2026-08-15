@@ -24,7 +24,16 @@ This downloads the latest iptv-org datasets, joins channels + streams + logos, f
 
 ## Add channels by hand
 
-`data/extra-channels.json` holds curated channels that get merged into the catalog on every rebuild. Use it for verified streams the iptv-org join misses — most importantly **official FAST feeds whose stream entries carry no channel id**, which the automatic join drops (that's how all 9 CNN channels were added). Each entry may list `alts` as fallback sources.
+`data/extra-channels.json` holds curated channels that get merged into the catalog on every rebuild. Use it for verified streams the iptv-org join misses — most importantly **official FAST feeds whose stream entries carry no channel id**, which the automatic join drops (that's how the CNN channels were added). Each entry may list `alts` as fallback sources.
+
+It also carries channels whose iptv-org stream is dead but that are reachable from another public playlist — the route that revived 51 African channels. iptv-org indexes **2,676 African channels but has streams for only ~340**, so cross-referencing other playlists is the main way to grow that region.
+
+## Exporting lists
+
+```bash
+node scripts/export-list.mjs NG live       # one country, live only
+node scripts/export-list.mjs AFRICA live   # a whole region, grouped by country
+```
 
 ## Health-check the streams
 
@@ -33,7 +42,7 @@ node scripts/check-streams.mjs          # probes all ~10k streams, takes a few m
 node scripts/check-streams.mjs 20 CNN   # probe only channels matching a regex
 ```
 
-Stamps every channel with `ok: true/false`.
+Stamps every channel with `ok: true/false`. Streams that advertise **only HEVC** variants are marked unavailable — hls.js cannot demux HEVC inside MPEG-TS, so those channels can never play in a browser no matter how healthy the stream is.
 
 ## Catch fake-live channels
 

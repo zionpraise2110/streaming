@@ -58,7 +58,14 @@ async function probeOne(ch) {
     const { value } = await reader.read();
     reader.cancel().catch(() => {});
     if (!value || !value.length) return false;
-    const head = Buffer.from(value.slice(0, 512)).toString('utf8');
+    const head = Buffer.from(value.slice(0, 4096)).toString('utf8');
+    // hls.js cannot demux HEVC inside MPEG-TS. If a master playlist offers
+    // nothing but HEVC variants, the channel can never play in a browser —
+    // treat it as unavailable rather than listing a stream that always fails.
+    if (head.includes('#EXT-X-STREAM-INF')) {
+      const codecs = [...head.matchAll(/CODECS="([^"]+)"/g)].map((m) => m[1]);
+      if (codecs.length && codecs.every((c) => /hev1|hvc1/i.test(c))) return false;
+    }
     // If it claims to be HLS, verify it actually is; otherwise (direct
     // MPEG-TS/MP4 streams) any bytes back means alive.
     if (/\.m3u8?(\?|$)/i.test(new URL(res.url || ch.url).pathname)) {

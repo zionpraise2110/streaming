@@ -2,39 +2,947 @@
   "note": "Hand-curated channels merged into the catalog by scripts/update-channels.mjs. Use for verified streams the iptv-org join misses (e.g. streams with no channel id). Each entry may carry `alts` as fallback sources. Verify additions with scripts/check-live.mjs — a stream can serve healthy bytes and still be a looping recording. CNN International was removed for exactly that reason: warnermediacdn's cnngo/cnn_slate feed carries EXT-X-ENDLIST and a 15-day-stale timestamp, i.e. a 10-minute reel on repeat, not the live channel.",
   "channels": [
     {
+      "id": "A2CNN.al",
+      "name": "A2 CNN",
+      "country": "AL",
+      "categories": [
+        "news"
+      ],
+      "network": "CNN",
+      "website": "https://a2news.com/",
+      "url": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "FilinfoTV.bf",
+      "name": "Filinfo TV",
+      "country": "BF",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://filinfos.net/",
+      "logo": "https://i.imgur.com/KG93Tvn.png",
+      "url": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "ImpactTV.bf",
+      "name": "Impact TV",
+      "country": "BF",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "http://www.impact-tele.tv/",
+      "logo": "https://i.imgur.com/nynh5LY.png",
+      "url": "https://edge11.vedge.infomaniak.com/livecast/ik:impacttv-2/manifest.m3u8",
+      "quality": "360p"
+    },
+    {
+      "id": "RTB.bf",
+      "name": "RTB",
+      "country": "BF",
+      "categories": [],
+      "network": null,
+      "website": "https://www.rtb.bf/",
+      "logo": "https://i.imgur.com/BFfLV0y.png",
+      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+      "quality": "360p"
+    },
+    {
+      "id": "ADOTV.bj",
+      "name": "ADO TV",
+      "country": "BJ",
+      "categories": [
+        "kids",
+        "sports"
+      ],
+      "network": null,
+      "website": "https://srtb.bj/directbenintvjuniors/",
+      "logo": "https://i.imgur.com/pxFamLr.png",
+      "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "ICONETV.bj",
+      "name": "ICONE TV",
+      "country": "BJ",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://iconetv.bj/",
+      "logo": "https://i.imgur.com/Aws11wj.jpeg",
+      "url": "https://lecteur.iconetv.bj/hls/stream.m3u8",
+      "quality": null
+    },
+    {
+      "id": "KassouaTV.bj",
+      "name": "KassouaTV",
+      "country": "BJ",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "http://kassouatv.great-site.net/",
+      "logo": "https://i.imgur.com/EfX3HNG.png",
+      "url": "https://playtv4k.live/live/kassouatv/index.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "ORTBTV.bj",
+      "name": "ORTB TV",
+      "country": "BJ",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://srtb.bj/benintv/",
+      "logo": "https://i.imgur.com/o6zAR88.png",
+      "url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "CNNBrasil.br",
+      "name": "CNN Brasil",
+      "country": "BR",
+      "categories": [
+        "news"
+      ],
+      "network": "CNN",
+      "website": "https://www.cnnbrasil.com.br/aovivo/",
+      "url": "https://ythls.armelin.one/channel/UCvdwhh_fDyWccR42-rReZLw.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "BarakaTelevision.cd",
+      "name": "Baraka Television",
+      "country": "CD",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/IKXddHN.png",
+      "url": "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8",
+      "quality": null
+    },
+    {
+      "id": "RLPROTV.cd",
+      "name": "RL PRO TV",
+      "country": "CD",
+      "categories": [
+        "documentary"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/PIBtCEN.jpeg",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "StarTV.cd",
+      "name": "Star TV",
+      "country": "CD",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://www.star-tv.online/",
+      "logo": "https://i.imgur.com/F2jXFWK.jpg",
+      "url": "https://livestar.siliconweb.com/starvod/star4/star4.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "Esaie45Tele.cg",
+      "name": "Esaie 45 Tele",
+      "country": "CG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/nc9QBnD.png",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "quality": "576p"
+    },
+    {
+      "id": "MiracleTVPlus.ci",
+      "name": "Miracle TV+",
+      "country": "CI",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://miracle-tvplus.com/en/",
+      "logo": "https://i.imgur.com/AQ60OYO.png",
+      "url": "https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "DreamChannel.cm",
+      "name": "Dream Channel",
+      "country": "CM",
+      "categories": [
+        "culture"
+      ],
+      "network": null,
+      "website": "https://webtv.dreamtv.cm/",
+      "logo": "https://i.ibb.co/2yCGTLP/download-65.jpg",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "quality": null
+    },
+    {
+      "id": "ForYouTV.cm",
+      "name": "For You TV",
+      "country": "CM",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://foryoumedia-africa.com/",
+      "logo": "https://i.imgur.com/1oMboXL.png",
+      "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+      "quality": null
+    },
+    {
+      "id": "PanafricanMediaTV.cm",
+      "name": "Panafrican Media TV",
+      "country": "CM",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://panafricanmedia.tv/",
+      "logo": "https://i.imgur.com/wneSSYM.png",
+      "url": "https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "CNNPrimaNews.cz",
+      "name": "CNN Prima News",
+      "country": "CZ",
+      "categories": [
+        "news"
+      ],
+      "network": "CNN",
+      "website": "https://cnn.iprima.cz/",
+      "url": "http://88.212.15.19/live/test_cnn_pirma_news/playlist.m3u8",
+      "quality": "1080p",
+      "alts": [
+        {
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews"
+        }
+      ]
+    },
+    {
+      "id": "AlGhadTV.eg",
+      "name": "Al Ghad TV",
+      "country": "EG",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://www.alghad.tv/",
+      "logo": "https://i.imgur.com/ga6NXb9.png",
+      "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+      "quality": null
+    },
+    {
+      "id": "AlhayatTV.eg",
+      "name": "Alhayat TV",
+      "country": "EG",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://elcinema.com/en/tvguide/1137/",
+      "logo": "https://i.imgur.com/bl9ie9u.png",
+      "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "ElRadio9090FM.eg",
+      "name": "El Radio 9090 FM",
+      "country": "EG",
+      "categories": [
+        "music"
+      ],
+      "network": null,
+      "website": "https://www.9090.fm/",
+      "logo": "https://www.9090.fm/images/logo.png",
+      "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "ExtraLive.eg",
+      "name": "Extra Live",
+      "country": "EG",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/Cv2O0Cj.png",
+      "url": "https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "HudaTV.eg",
+      "name": "Huda TV",
+      "country": "EG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://huda.tv/",
+      "logo": "https://i.imgur.com/1UUjU26.png",
+      "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+      "quality": null
+    },
+    {
+      "id": "MBC1Egypt.eg",
+      "name": "MBC 1 Egypt",
+      "country": "EG",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "MBCMasr.eg",
+      "name": "MBC Masr",
+      "country": "EG",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "http://www.mbc.net/ar/mbc-maser.html",
+      "logo": "https://i.imgur.com/o2elx0u.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "MBCMasr2.eg",
+      "name": "MBC Masr 2",
+      "country": "EG",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "http://www.mbc.net/ar/mbc-maser.html",
+      "logo": "https://i.imgur.com/KHo7Gtn.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "MixHollywood.eg",
+      "name": "Mix Hollywood",
+      "country": "EG",
+      "categories": [
+        "movies"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/1ENdbZn.png",
+      "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "ERiTV1.er",
+      "name": "ERi-TV 1",
+      "country": "ER",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://www.dendenmedia.com/",
+      "logo": "https://i.imgur.com/bTR0Huw.png",
+      "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
+      "quality": null
+    },
+    {
+      "id": "MerejaTV.et",
+      "name": "Mereja TV",
+      "country": "ET",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": "https://mereja.com/main/",
+      "logo": "https://i.imgur.com/PaAacxF.png",
+      "url": "https://rumble.com/live-hls-dvr/4c14o3/playlist.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "BestTV.gh",
+      "name": "Best TV",
+      "country": "GH",
+      "categories": [],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/BxVNEfN.png",
+      "url": "https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "OTV.gh",
+      "name": "OTV",
+      "country": "GH",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "http://live.oceanstvgh.com/",
+      "logo": "https://pbs.twimg.com/profile_images/1034118312437919744/emeWo-ag_400x400.jpg",
+      "url": "https://5dcabf026b188.streamlock.net/OceansTV/livestream/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "RockTV.gh",
+      "name": "Rock TV",
+      "country": "GH",
+      "categories": [],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/5XNahm3.png",
+      "url": "https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8",
+      "quality": null
+    },
+    {
+      "id": "EvasionTV.gn",
+      "name": "Evasion TV",
+      "country": "GN",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://groupeevasionguinee.info/",
+      "logo": "https://i.imgur.com/TTWl2Iy.png",
+      "url": "https://kali.vdopanel.com:3788/hybrid/play.m3u8",
+      "quality": null
+    },
+    {
+      "id": "CNNIndonesia.id",
+      "name": "CNN Indonesia",
+      "country": "ID",
+      "categories": [
+        "news"
+      ],
+      "network": "CNN",
+      "website": "https://www.cnnindonesia.com/tv",
+      "url": "http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "InooroTV.ke",
+      "name": "Inooro TV",
+      "country": "KE",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://citizen.digital/tv/inooro-tv-14",
+      "logo": "https://i.imgur.com/5qFJtmo.png",
+      "url": "https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8",
+      "quality": null
+    },
+    {
+      "id": "SuperTV.lr",
+      "name": "Super TV",
+      "country": "LR",
+      "categories": [
+        "general"
+      ],
+      "network": "Spoon Network",
+      "website": "https://www.spoonfmradio.com/",
+      "logo": "https://i.imgur.com/vs9nSm3.png",
+      "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
+      "quality": "720p",
+      "alts": [
+        {
+          "url": "https://vimnitaly.akamaized.net/hls/live/2094034/super/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ChadaTV.ma",
+      "name": "Chada TV",
+      "country": "MA",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://chadatv.com/",
+      "logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "Medi1TVAfrique.ma",
+      "name": "Medi1TV Afrique",
+      "country": "MA",
+      "categories": [
+        "news"
+      ],
+      "network": "Medi1TV",
+      "website": "https://medi1tv.com/",
+      "logo": "https://i.imgur.com/a20DHnj.png",
+      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
+      "quality": "1080p",
+      "alts": [
+        {
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "Medi1TVArabic.ma",
+      "name": "Medi1TV Arabic",
+      "country": "MA",
+      "categories": [
+        "news"
+      ],
+      "network": "Medi1TV",
+      "website": "https://medi1tv.com/",
+      "logo": "https://i.imgur.com/3YsZPY6.jpeg",
+      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
+      "quality": "1080p",
+      "alts": [
+        {
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "Medi1TVMaghreb.ma",
+      "name": "Medi1TV Maghreb",
+      "country": "MA",
+      "categories": [
+        "news"
+      ],
+      "network": "Medi1TV",
+      "website": "https://medi1tv.com/",
+      "logo": "https://i.imgur.com/F5OFQsp.jpeg",
+      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
+      "quality": "1080p",
+      "alts": [
+        {
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "D3TV.ml",
+      "name": "D3 TV",
+      "country": "ML",
+      "categories": [
+        "music"
+      ],
+      "network": null,
+      "website": "https://d3tv.net/",
+      "logo": "https://i.imgur.com/uFEIBtB.png",
+      "url": "https://live20.bozztv.com/akamaissh101/ssh101/d3tvnet/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "MBC3.mu",
+      "name": "MBC 3",
+      "country": "MU",
+      "categories": [
+        "culture"
+      ],
+      "network": null,
+      "website": "https://mbcradio.tv/mbc-3",
+      "logo": "https://i.imgur.com/apouTRP.png",
+      "url": "https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "MBC4.mu",
+      "name": "MBC 4",
+      "country": "MU",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://mbcradio.tv/mbc-4",
+      "logo": "https://i.imgur.com/lWJsrhk.png",
+      "url": "https://mbc4-prod-dub-ak.akamaized.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "MBC5.mu",
+      "name": "MBC 5",
+      "country": "MU",
+      "categories": [
+        "kids"
+      ],
+      "network": null,
+      "website": "https://mbcradio.tv/mbc-5",
+      "logo": "https://i.imgur.com/WGjYmUv.png",
+      "url": "https://shls-mbc5-prod-dub.shahid.net/out/v1/2720564b6a4641658fdfb6884b160da2/index.m3u8",
+      "quality": "1080p",
+      "alts": [
+        {
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "TVM.mz",
+      "name": "TVM",
+      "country": "MZ",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://www.tvm.co.mz/",
+      "logo": "https://i.imgur.com/Vqv7R3Y.png",
+      "url": "https://stream.tvm.co.mz/hls/tvm/playlist.m3u8",
+      "quality": null
+    },
+    {
+      "id": "AMusicChannel.ng",
+      "name": "AMusic Channel",
+      "country": "NG",
+      "categories": [
+        "music"
+      ],
+      "network": null,
+      "website": "http://amusic.tv/",
+      "logo": "https://i.imgur.com/06zuf64.png",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "FlameTV.ng",
+      "name": "Flame TV",
+      "country": "NG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://flametv.tv/",
+      "logo": "https://i.imgur.com/ORKcnzr.png",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "KingsviewTV.ng",
+      "name": "Kingsview TV",
+      "country": "NG",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://kingsview.tv/",
+      "logo": "https://i.imgur.com/py1XOXX.png",
+      "url": "https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "Nigbati.ng",
+      "name": "Nigbati",
+      "country": "NG",
+      "categories": [
+        "culture"
+      ],
+      "network": null,
+      "website": "https://www.nigbati.tv/",
+      "logo": null,
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "SilverbirdNews24.ng",
+      "name": "Silverbird News 24",
+      "country": "NG",
+      "categories": [
+        "news"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/9jcV9oG.png",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "TVC.ng",
+      "name": "TVC",
+      "country": "NG",
+      "categories": [],
+      "network": null,
+      "website": "https://www.tvcentertainment.tv/",
+      "logo": "https://i.imgur.com/ReV8R5S.png",
+      "url": "http://212.5.144.156:8080/tvc/index.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "WholeWordTV.ng",
+      "name": "Whole Word TV",
+      "country": "NG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://godhouse.org/",
+      "logo": "https://i.imgur.com/71MRtuK.png",
+      "url": "https://wholewordtv-live.lg.mncdn.com/wholewordtv/wholewordtv/index.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "IsiboTV.rw",
+      "name": "Isibo TV",
+      "country": "RW",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://www.isibo.tv/maintenance/",
+      "logo": "https://i.imgur.com/bXhEeTC.png",
+      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "TV1.rw",
+      "name": "TV1",
+      "country": "RW",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://www.tv1.rw/",
+      "logo": "https://i.imgur.com/wk59tHA.png",
+      "url": "https://live.tv1.rw/index.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "MercyTV.sl",
+      "name": "Mercy TV",
+      "country": "SL",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://christfaithmedia.co/mercytv/",
+      "logo": "https://i.imgur.com/YPAM74x.jpeg",
+      "url": "https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/bff8bd53-ee89-2c76-6a51-95a0003f7d96/master.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "RTS1.sn",
+      "name": "RTS 1",
+      "country": "SN",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://www.rts.sn/tv/rts-1",
+      "logo": "https://i.imgur.com/HHGktpF.png",
+      "url": "https://webtvstream.bhtelecom.ba/rts1.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "RTS2.sn",
+      "name": "RTS 2",
+      "country": "SN",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://www.rts.sn/tv/rts-2",
+      "logo": "https://i.imgur.com/YypHsF4.png",
+      "url": "https://webtvstream.bhtelecom.ba/rts2.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "SenJeunesTV.sn",
+      "name": "SenJeunes TV",
+      "country": "SN",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://senjeunes.net/",
+      "logo": "https://i.imgur.com/MeCSPsI.jpg",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "quality": "480p"
+    },
+    {
+      "id": "SaabTV.so",
+      "name": "Saab TV",
+      "country": "SO",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "http://www.saabtv.com/",
+      "logo": "https://i.imgur.com/JEC1J89.png",
+      "url": "https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8",
+      "quality": "576p"
+    },
+    {
+      "id": "TeleTchad.td",
+      "name": "Tele Tchad",
+      "country": "TD",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://onama.td/",
+      "logo": "https://i.imgur.com/udSzfHD.png",
+      "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
+      "quality": "1080p"
+    },
+    {
+      "id": "IBNTV.tz",
+      "name": "IBN TV",
+      "country": "TZ",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://www.ibn-tv.co.tz/",
+      "logo": "https://i.imgur.com/hkV51ij.png",
+      "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+      "quality": null
+    },
+    {
+      "id": "IBNTVAfrica.tz",
+      "name": "IBN TV Africa",
+      "country": "TZ",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "http://www.ibn-tv.co.tz/",
+      "logo": "https://i.imgur.com/eKy2ocd.png",
+      "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+      "quality": null
+    },
+    {
+      "id": "AlphaDigital.ug",
+      "name": "Alpha Digital",
+      "country": "UG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "http://imc.ug/",
+      "logo": "https://i.imgur.com/sLt242H.png",
+      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "quality": null
+    },
+    {
+      "id": "DeltaTVTukole.ug",
+      "name": "Delta TV Tukole",
+      "country": "UG",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://deltatvtukole.business.site/",
+      "logo": "https://i.imgur.com/VgnavMu.jpg",
+      "url": "http://hbbtv-server.zivoli.it:8080/hls/deltatv/deltatv/index.m3u8",
+      "quality": null
+    },
+    {
+      "id": "FORTTV.ug",
+      "name": "FORT TV",
+      "country": "UG",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": "https://fort-tv.com/",
+      "logo": "https://i.ibb.co/4KN5zW9/fort-tv-logo-GENE.png",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "quality": "720p"
+    },
+    {
+      "id": "RwenzoriTV.ug",
+      "name": "Rwenzori TV",
+      "country": "UG",
+      "categories": [
+        "general"
+      ],
+      "network": null,
+      "website": "https://rwenzoritv.com/",
+      "logo": "https://i.imgur.com/qo4QHfz.png",
+      "url": "https://stream.rwenzoritv.com:3232/live/rwenzoritvlive.m3u8",
+      "quality": null
+    },
+    {
+      "id": "SaltTV.ug",
+      "name": "Salt TV",
+      "country": "UG",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://www.saltmedia.ug/",
+      "logo": "https://i.imgur.com/AK9nE6Y.png",
+      "url": "https://stream.salttelevision.com/hls/stream.m3u8",
+      "quality": "720p"
+    },
+    {
       "id": "CNNHeadlines.us",
       "name": "CNN Headlines",
       "country": "US",
-      "categories": ["news"],
+      "categories": [
+        "news"
+      ],
       "network": "CNN",
       "website": "https://pluto.tv/us/live-tv/5421f71da6af422839419cb3",
       "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
       "url": "https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8",
       "quality": null,
-      "alts": [{ "url": "https://jmp2.uk/plu-66c45c274f25dd00092739ee.m3u8" }]
+      "alts": [
+        {
+          "url": "https://jmp2.uk/plu-66c45c274f25dd00092739ee.m3u8"
+        }
+      ]
     },
     {
       "id": "CNNHeadlinesInternational.us",
       "name": "CNN Headlines International",
       "country": "US",
-      "categories": ["news"],
+      "categories": [
+        "news"
+      ],
       "network": "CNN",
       "website": "https://pluto.tv",
       "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
       "url": "https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8",
       "quality": null,
       "alts": [
-        { "url": "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8" },
-        { "url": "https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8" },
-        { "url": "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8" },
-        { "url": "https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8" }
+        {
+          "url": "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
+        },
+        {
+          "url": "https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8"
+        },
+        {
+          "url": "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8"
+        },
+        {
+          "url": "https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8"
+        }
       ]
     },
     {
       "id": "CNNNoticias.us",
       "name": "CNN Noticias",
       "country": "US",
-      "categories": ["news"],
+      "categories": [
+        "news"
+      ],
       "network": "CNN",
       "website": "https://pluto.tv/us/live-tv/673248f9030a2c0008033af8",
       "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
@@ -45,7 +953,10 @@
       "id": "CNNOriginals.us",
       "name": "CNN Originals",
       "country": "US",
-      "categories": ["documentary", "news"],
+      "categories": [
+        "documentary",
+        "news"
+      ],
       "network": "CNN",
       "website": "https://pluto.tv/us/live-tv/66e0b4536ad04d0008fff4b2",
       "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
@@ -53,44 +964,55 @@
       "quality": null
     },
     {
-      "id": "CNNPrimaNews.cz",
-      "name": "CNN Prima News",
-      "country": "CZ",
-      "categories": ["news"],
-      "network": "CNN",
-      "website": "https://cnn.iprima.cz/",
-      "url": "http://88.212.15.19/live/test_cnn_pirma_news/playlist.m3u8",
-      "quality": "1080p",
-      "alts": [{ "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews" }]
+      "id": "FaithTV.za",
+      "name": "Faith TV",
+      "country": "ZA",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://myfaith.tv/",
+      "logo": "https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bcf232.jpg",
+      "url": "https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8",
+      "quality": "576p"
     },
     {
-      "id": "A2CNN.al",
-      "name": "A2 CNN",
-      "country": "AL",
-      "categories": ["news"],
-      "network": "CNN",
-      "website": "https://a2news.com/",
-      "url": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
-      "quality": "720p"
+      "id": "FanoTV.za",
+      "name": "Fano TV",
+      "country": "ZA",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "https://fanoministries.co.za/",
+      "logo": "https://i.imgur.com/NqjJk7m.png",
+      "url": "https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8",
+      "quality": null
     },
     {
-      "id": "CNNIndonesia.id",
-      "name": "CNN Indonesia",
-      "country": "ID",
-      "categories": ["news"],
-      "network": "CNN",
-      "website": "https://www.cnnindonesia.com/tv",
-      "url": "http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8",
-      "quality": "720p"
+      "id": "HomebaseTV.za",
+      "name": "Homebase TV",
+      "country": "ZA",
+      "categories": [
+        "religious"
+      ],
+      "network": null,
+      "website": "http://www.homebasetv.org/",
+      "logo": "https://i.imgur.com/MaLNfJG.png",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8",
+      "quality": "480p"
     },
     {
-      "id": "CNNBrasil.br",
-      "name": "CNN Brasil",
-      "country": "BR",
-      "categories": ["news"],
-      "network": "CNN",
-      "website": "https://www.cnnbrasil.com.br/aovivo/",
-      "url": "https://ythls.armelin.one/channel/UCvdwhh_fDyWccR42-rReZLw.m3u8",
+      "id": "CityTV.zm",
+      "name": "City TV",
+      "country": "ZM",
+      "categories": [
+        "entertainment"
+      ],
+      "network": null,
+      "website": null,
+      "logo": "https://i.imgur.com/pTUmqhZ.png",
+      "url": "https://tv.city.bg/play/tshls/citytv/index.m3u8",
       "quality": "1080p"
     }
   ]

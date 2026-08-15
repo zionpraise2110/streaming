@@ -23,10 +23,15 @@ const POLL_GAP_MS = 70000; // must exceed the longest realistic segment duration
 const STALE_HOURS = 6;
 
 const RECHECK = process.argv.includes('--recheck');
+// --cc=NG,ZA restricts the scan to those countries.
+const ccArg = process.argv.find((a) => a.startsWith('--cc='));
+const CCS = ccArg ? new Set(ccArg.slice(5).toUpperCase().split(',')) : null;
 
 const catalog = JSON.parse(fs.readFileSync(CATALOG, 'utf8'));
 const targets = catalog.channels.filter(
-  (c) => (RECHECK ? c.live === false : c.ok !== false) && (!FILTER || FILTER.test(c.name))
+  (c) => (RECHECK ? c.live === false : c.ok !== false)
+    && (!FILTER || FILTER.test(c.name))
+    && (!CCS || CCS.has(c.country))
 );
 console.log(
   `Checking ${targets.length} ${RECHECK ? 'previously-flagged ' : ''}channels for looping/stale content...\n`

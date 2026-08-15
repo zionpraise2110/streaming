@@ -5,6 +5,7 @@
   const PINNED = ['US', 'UK', 'CA'];
   const PAGE_SIZE = 60;
   const DIRECT_TIMEOUT_MS = 9000; // per-attempt watchdog; channels can have up to 6 attempts
+  const SLOW_TIMEOUT_MS = 25000;  // extended budget once a source proves it is delivering data
 
   const $ = (id) => document.getElementById(id);
   const els = {
@@ -375,9 +376,21 @@
     }
     setStatus(i === 0 ? '📡 Tuning in…' : `🔁 Trying another source (${i + 1}/${attempts.length})…`);
     const src = attempts[i];
-    const giveUp = setTimeout(() => {
+    // Watchdog: abandon a source that shows no sign of life. If it *is*
+    // delivering data (common on distant, high-latency servers), grant more
+    // time rather than dropping a stream that would have played.
+    let giveUp = setTimeout(fail, DIRECT_TIMEOUT_MS);
+    let extended = false;
+    function fail() {
       if (token === state.playToken) tryPlay(ch, attempts, i + 1);
-    }, DIRECT_TIMEOUT_MS);
+    }
+    function extendOnce() {
+      if (extended || token !== state.playToken) return;
+      extended = true;
+      clearTimeout(giveUp);
+      giveUp = setTimeout(fail, SLOW_TIMEOUT_MS);
+      setStatus('📡 Buffering… (slow connection to this broadcaster)');
+    }
 
     const onPlaying = () => { if (token === state.playToken) { clearTimeout(giveUp); setStatus(null); } };
     els.video.addEventListener('playing', onPlaying, { once: true });
@@ -393,6 +406,7 @@
         levelLoadingMaxRetry: 1,
       });
       state.hls = hls;
+      hls.on(Hls.Events.FRAG_LOADED, extendOnce);
       hls.on(Hls.Events.ERROR, (_e, data) => {
         if (!data.fatal || token !== state.playToken) return;
         clearTimeout(giveUp);
