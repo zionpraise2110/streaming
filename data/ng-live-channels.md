@@ -1,8 +1,8 @@
 # Nigeria Live Channels — Stream Links
 
-Generated 2026-08-15 from data/channels.json (iptv-org public streams).
+Generated 2026-12-08 from data/channels.json (iptv-org public streams).
 
-**34 channels currently shown in the app — 34 verified live, 0 not yet checked.**
+**36 channels currently shown in the app — 34 verified live, 2 not yet checked.**
 
 Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run scripts/check-streams.mjs to refresh)
 
@@ -20,7 +20,7 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **New Vision TV** (360p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8) · [site](https://crichurch.org/)
 - 🟢 **Whole Word TV** (720p) — [stream](https://wholewordtv-live.lg.mncdn.com/wholewordtv/wholewordtv/index.m3u8) · [site](https://godhouse.org/)
 
-## General (8)
+## General (9)
 
 - 🟢 **Approval TV** (720p) — [stream](https://live.approvaltv.com/approvaltv/index.m3u8) · [site](https://approvaltv.com)
 - 🟢 **BCS StarCross TV** (576p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8) · [site](http://ooo-bcsonline.org/starcross-tv/)
@@ -30,6 +30,7 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **UTV Africa** (720p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8) · [site](https://www.utvafrica.com/watch)
 - 🟢 **Waffi TV** (240p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8) · [site](https://waffitv.com/)
 - 🟢 **Yobe TV** (720p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8) · [site](http://ytv.ng/)
+- ⚪ **TV-WEST** (720p) — [stream](https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8) · [site](https://tvwest.ng/)
 
 ## Uncategorized (7)
 
@@ -47,14 +48,15 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **Qausain TV** (720p) — [stream](https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8) · [site](https://www.qausaintv.com/)
 - 🟢 **Superscreen TV** (412p) — [stream](https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8) · [site](https://superscreen.tv/)
 
+## Music (2)
+
+- 🟢 **AMusic Channel** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8) · [site](http://amusic.tv/)
+- ⚪ **HMTV** (720p) — [stream](https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8) · [site](https://watchhmtv.com)
+
 ## News (2)
 
 - 🟢 **News Central** — [stream](https://wf.newscentral.ng:8443/hls/stream.m3u8) · [site](http://newscentral.africa/)
 - 🟢 **Silverbird News 24** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8)
-
-## Music (1)
-
-- 🟢 **AMusic Channel** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8) · [site](http://amusic.tv/)
 
 ## Movies (1)
 

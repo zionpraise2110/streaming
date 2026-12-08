@@ -1,8 +1,8 @@
 # Nigeria Channels — Stream Links
 
-Generated 2026-08-15 from data/channels.json (iptv-org public streams).
+Generated 2026-12-08 from data/channels.json (iptv-org public streams).
 
-**53 channels — 34 verified live, 19 offline at last health check.**
+**55 channels — 34 verified live, 21 offline at last health check.**
 
 Status: 🟢 live · 🔴 offline (streams churn — re-run scripts/check-streams.mjs to refresh)
 
@@ -43,7 +43,7 @@ Status: 🟢 live · 🔴 offline (streams churn — re-run scripts/check-stream
 - 🔴 **TVC** (1080p) — [stream](http://212.5.144.156:8080/tvc/index.m3u8) · [site](https://www.tvcentertainment.tv/)
 - 🔴 **Wap TV** (720p) — [stream](https://newproxy3.vidivu.tv/waptv/index.m3u8) · [site](https://waptvchannel.com/)
 
-## General (9)
+## General (10)
 
 - 🟢 **Approval TV** (720p) — [stream](https://live.approvaltv.com/approvaltv/index.m3u8) · [site](https://approvaltv.com)
 - 🟢 **BCS StarCross TV** (576p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8) · [site](http://ooo-bcsonline.org/starcross-tv/)
@@ -54,6 +54,7 @@ Status: 🟢 live · 🔴 offline (streams churn — re-run scripts/check-stream
 - 🟢 **Waffi TV** (240p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8) · [site](https://waffitv.com/)
 - 🟢 **Yobe TV** (720p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8) · [site](http://ytv.ng/)
 - 🔴 **Fortis TV** — [stream](https://stream.fortistv.com/hls/fortis-news/index.m3u8) · [site](https://fortistv.com/)
+- ⚪ **TV-WEST** (720p) — [stream](https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8) · [site](https://tvwest.ng/)
 
 ## News (6)
 
@@ -71,9 +72,10 @@ Status: 🟢 live · 🔴 offline (streams churn — re-run scripts/check-stream
 - 🟢 **Superscreen TV** (412p) — [stream](https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8) · [site](https://superscreen.tv/)
 - 🔴 **NTA International** (576p) — [stream](https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8) · [site](https://www.nta.ng/)
 
-## Music (1)
+## Music (2)
 
 - 🟢 **AMusic Channel** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8) · [site](http://amusic.tv/)
+- ⚪ **HMTV** (720p) — [stream](https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8) · [site](https://watchhmtv.com)
 
 ## Movies (1)
 

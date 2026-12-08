@@ -1,12 +1,12 @@
 # Africa Live Channels — Stream Links
 
-Generated 2026-08-15 from data/channels.json (iptv-org public streams).
+Generated 2026-12-08 from data/channels.json (iptv-org public streams).
 
-**212 channels currently shown in the app — 212 verified live, 0 not yet checked.**
+**215 channels currently shown in the app — 209 verified live, 6 not yet checked.**
 
 Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run scripts/check-streams.mjs to refresh)
 
-## 🇳🇬 Nigeria (34)
+## 🇳🇬 Nigeria (36)
 
 - 🟢 **ACNN** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8) · [site](https://www.acnntv.com/)
 - 🟢 **AMusic Channel** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8) · [site](http://amusic.tv/)
@@ -42,29 +42,10 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **Wazobia Max TV Port-Harcourt** (720p) — [stream](https://wazobia.live:8333/channel/wmaxph.m3u8) · [site](https://www.wazobiamax.ng/ph)
 - 🟢 **Whole Word TV** (720p) — [stream](https://wholewordtv-live.lg.mncdn.com/wholewordtv/wholewordtv/index.m3u8) · [site](https://godhouse.org/)
 - 🟢 **Yobe TV** (720p) — [stream](https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8) · [site](http://ytv.ng/)
+- ⚪ **HMTV** (720p) — [stream](https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8) · [site](https://watchhmtv.com)
+- ⚪ **TV-WEST** (720p) — [stream](https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8) · [site](https://tvwest.ng/)
 
-## 🇪🇬 Egypt (18)
-
-- 🟢 **Aghapy TV** (1080p) — [stream](https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8) · [site](http://www.aghapy.tv/)
-- 🟢 **Al Masriyah** (1080p) — [stream](http://185.9.2.18/chid_247/index.m3u8) · [site](http://dotnet.ertu.org/)
-- 🟢 **Alhayat TV** (720p) — [stream](https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8) · [site](https://elcinema.com/en/tvguide/1137/)
-- 🟢 **CBC** (576p) — [stream](https://flu.systemnet.tv/CBC/index.m3u8) · [site](https://www.cbc-eg.com/)
-- 🟢 **CBC Drama** (576p) — [stream](https://flu.systemnet.tv/CBCDrama/index.m3u8) · [site](https://www.cbc-eg.com/drama)
-- 🟢 **CBC Sofra** (576p) — [stream](https://flu.systemnet.tv/CBCSofra/index.m3u8) · [site](https://sofra.cbc-eg.com/)
-- 🟢 **Coptic TV** (720p) — [stream](https://ctv.icopts.app/CTV/index.fmp4.m3u8) · [site](https://www.ctvchannel.tv/)
-- 🟢 **El Radio 9090 FM** (480p) — [stream](https://9090video.mobtada.com/hls/stream.m3u8) · [site](https://www.9090.fm/)
-- 🟢 **Extra Live** (1080p) — [stream](https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8)
-- 🟢 **Huda TV** — [stream](https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8) · [site](https://huda.tv/)
-- 🟢 **Koogi TV** (1080p) — [stream](https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8) · [site](https://www.koogi.tv/)
-- 🟢 **Mazzika** (576p) — [stream](http://149.100.11.235:8080/Mazzika/index.m3u8) · [site](https://mazzikagroup.com/)
-- 🟢 **MBC 1 Egypt** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8)
-- 🟢 **MBC Masr** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8) · [site](http://www.mbc.net/ar/mbc-maser.html)
-- 🟢 **MBC Masr 2** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8) · [site](http://www.mbc.net/ar/mbc-maser.html)
-- 🟢 **Mix Hollywood** (720p) — [stream](https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8)
-- 🟢 **NogoumFMTV** (672p) — [stream](https://nogoumtv.nrpstream.com/hls/stream.m3u8) · [site](https://www.nogoumfm.net/)
-- 🟢 **Watan TV** (1080p) — [stream](https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8) · [site](https://watanegypt.tv/)
-
-## 🇿🇦 South Africa (16)
+## 🇿🇦 South Africa (17)
 
 - 🟢 **1KZN TV** (576p) — [stream](https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8) · [site](http://www.1kzntv.co.za/)
 - 🟢 **BOKTV** (720p) — [stream](https://livestream2.bokradio.co.za/hls/Bok5c.m3u8) · [site](https://www.bokradio.co.za/)
@@ -82,6 +63,26 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **Tshwane TV** (576p) — [stream](https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8) · [site](http://www.tshwane.tv/)
 - 🟢 **TV BRICS Africa** (1080p) — [stream](https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8)
 - 🟢 **WildEarth** (1080p) — [stream](https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8) · [site](https://wildearth.tv/)
+- ⚪ **Faith Africa** (1080p) — [stream](https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8) · [site](https://africa.myfaith.tv/)
+
+## 🇪🇬 Egypt (16)
+
+- 🟢 **Aghapy TV** (1080p) — [stream](https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8) · [site](http://www.aghapy.tv/)
+- 🟢 **Al Masriyah** (1080p) — [stream](http://185.9.2.18/chid_247/index.m3u8) · [site](http://dotnet.ertu.org/)
+- 🟢 **Alhayat TV** (720p) — [stream](https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8) · [site](https://elcinema.com/en/tvguide/1137/)
+- 🟢 **Coptic TV** (720p) — [stream](https://ctv.icopts.app/CTV/index.fmp4.m3u8) · [site](https://www.ctvchannel.tv/)
+- 🟢 **El Radio 9090 FM** (480p) — [stream](https://9090video.mobtada.com/hls/stream.m3u8) · [site](https://www.9090.fm/)
+- 🟢 **Extra Live** (1080p) — [stream](https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8)
+- 🟢 **Huda TV** — [stream](https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8) · [site](https://huda.tv/)
+- 🟢 **Koogi TV** (1080p) — [stream](https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8) · [site](https://www.koogi.tv/)
+- 🟢 **Mazzika** (576p) — [stream](http://149.100.11.235:8080/Mazzika/index.m3u8) · [site](https://mazzikagroup.com/)
+- 🟢 **MBC 1 Egypt** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8)
+- 🟢 **MBC Masr** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8) · [site](http://www.mbc.net/ar/mbc-maser.html)
+- 🟢 **MBC Masr 2** (1080p) — [stream](https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8) · [site](http://www.mbc.net/ar/mbc-maser.html)
+- 🟢 **Mix Hollywood** (720p) — [stream](https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8)
+- 🟢 **NogoumFMTV** (672p) — [stream](https://nogoumtv.nrpstream.com/hls/stream.m3u8) · [site](https://www.nogoumfm.net/)
+- 🟢 **Watan TV** (1080p) — [stream](https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8) · [site](https://watanegypt.tv/)
+- ⚪ **Nile Drama** (576p) — [stream](http://185.9.2.18/chid_352/index.m3u8) · [site](http://www.niletc.tv/Channel/drama)
 
 ## 🇺🇬 Uganda (15)
 
@@ -150,7 +151,7 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **2M** — [stream](http://185.9.2.18/chid_218/index.m3u8) · [site](https://2m.ma/)
 - 🟢 **2M Monde** (1080p) — [stream](https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8) · [site](https://2m.ma/)
 - 🟢 **Al Maghribia** (1080p) — [stream](http://185.9.2.18/chid_205/index.m3u8) · [site](https://www.snrt.ma/)
-- 🟢 **Arryadia** — [stream](http://149.100.11.252:8000/play/a065/index.m3u8) · [site](https://arryadia.snrt.ma/)
+- 🟢 **Arryadia** (720p) — [stream](http://149.100.11.252:8000/play/a065/index.m3u8) · [site](https://arryadia.snrt.ma/)
 - 🟢 **Chada TV** (720p) — [stream](https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8) · [site](https://chadatv.com/)
 - 🟢 **Medi1TV Afrique** (1080p) — [stream](https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8) · [site](https://medi1tv.com/)
 - 🟢 **Medi1TV Arabic** (1080p) — [stream](https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8) · [site](https://medi1tv.com/)
@@ -199,6 +200,14 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **TV1** (480p) — [stream](https://live.tv1.rw/index.m3u8) · [site](https://www.tv1.rw/)
 - 🟢 **TV10** (720p) — [stream](https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8) · [site](http://www.radiotv10.rw/)
 
+## 🇩🇿 Algeria (5)
+
+- 🟢 **AL24 News** — [stream](https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8) · [site](https://al24news.com/)
+- 🟢 **Amou Yazid TV** (576p) — [stream](http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8) · [site](http://tv.amouyazid.com/)
+- 🟢 **El-Heddaf TV** (1080p) — [stream](https://live.elheddaftv.com:8081/elheddaftv/index.m3u8) · [site](https://www.elheddaf.com/)
+- 🟢 **TV2** (1080p) — [stream](http://185.9.2.18/chid_347/index.m3u8) · [site](https://www.entv.dz/)
+- ⚪ **TV4** (720p) — [stream](http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0) · [site](http://entv.dz/)
+
 ## 🇹🇬 Togo (5)
 
 - 🟢 **Chandel TV** (720p) — [stream](https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8) · [site](https://chandeltv.tg/)
@@ -229,13 +238,6 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **Libya Al Wataniya** (360p) — [stream](https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8) · [site](http://www.ltv.ly/)
 - 🟢 **Tanasuh TV** (1080p) — [stream](https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8) · [site](https://tanasuh.tv/)
 - 🟢 **Wasat TV** (1080p) — [stream](https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8) · [site](http://wasat.tv/)
-
-## 🇩🇿 Algeria (4)
-
-- 🟢 **AL24 News** — [stream](https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8) · [site](https://al24news.com/)
-- 🟢 **Amou Yazid TV** (576p) — [stream](http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8) · [site](http://tv.amouyazid.com/)
-- 🟢 **El-Heddaf TV** (1080p) — [stream](https://live.elheddaftv.com:8081/elheddaftv/index.m3u8) · [site](https://www.elheddaf.com/)
-- 🟢 **TV2** (1080p) — [stream](http://185.9.2.18/chid_347/index.m3u8) · [site](https://www.entv.dz/)
 
 ## 🇨🇩 Democratic Republic of the Congo (4)
 
@@ -304,6 +306,10 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 ## 🇸🇴 Somalia (1)
 
 - 🟢 **Saab TV** (576p) — [stream](https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8) · [site](http://www.saabtv.com/)
+
+## 🇲🇷 Mauritania (1)
+
+- ⚪ **Sahara 24** (1080p) — [stream](https://live.saharamedias.net:3317/live/shara24live.m3u8) · [site](https://saharamedias.net/)
 
 ## 🇱🇷 Liberia (1)
 

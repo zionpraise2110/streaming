@@ -33,3 +33,5 @@
 "Wazobia Max TV Port-Harcourt","live","720p","","","https://wazobia.live:8333/channel/wmaxph.m3u8","https://www.wazobiamax.ng/ph"
 "Whole Word TV","live","720p","Religious","","https://wholewordtv-live.lg.mncdn.com/wholewordtv/wholewordtv/index.m3u8","https://godhouse.org/"
 "Yobe TV","live","720p","General","","https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8","http://ytv.ng/"
+"HMTV","unchecked","720p","Music","","https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8","https://watchhmtv.com"
+"TV-WEST","unchecked","720p","General","","https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8","https://tvwest.ng/"

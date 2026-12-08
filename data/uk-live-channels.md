@@ -1,17 +1,61 @@
 # United Kingdom Live Channels — Stream Links
 
-Generated 2026-08-09 from data/channels.json (iptv-org public streams).
+Generated 2026-12-08 from data/channels.json (iptv-org public streams).
 
-**92 channels currently shown in the app — 83 verified live, 9 not yet checked.**
+**126 channels currently shown in the app — 103 verified live, 23 not yet checked.**
 
 Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run scripts/check-streams.mjs to refresh)
 
-## Music (12)
+## Religious (20)
+
+- 🟢 **Ahlulbayt TV** (1080p) — [stream](https://cdn5.iqsat.net/iqb02/35fae546b99b61a038d52353487e8190.sdp/playlist.m3u8) · [site](https://ahlulbayt.co.uk/)
+- 🟢 **Akaal Channel** (396p) — [stream](https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8) · [site](https://akaalchannel.tv/)
+- 🟢 **Faith World TV** (1080p) — [stream](https://faithworldtv.abs.tv/1826926230/index.m3u8) · [site](https://www.faithworldtv.com/)
+- 🟢 **GOD TV** (576p) — [stream](https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8) · [site](https://www.god.tv/)
+- 🟢 **Kalemeh TV** — [stream](https://klmhls.wns.live/hls/stream.m3u8) · [site](https://kalemeh.tv/)
+- 🟢 **Kanshi TV** (720p) — [stream](https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8) · [site](https://www.kanshitv.co.uk/)
+- 🟢 **Miracle TV** (480p) — [stream](https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8) · [site](https://www.miracletv.co/)
+- 🟢 **MTA1 World** (720p) — [stream](https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA2 Europe** (720p) — [stream](https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA3 Al-Arabia** (1080p) — [stream](https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA4 Africa** (1080p) — [stream](https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA5 Africa** (1080p) — [stream](https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA6 Asia** (1080p) — [stream](https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA7 Asia** (1080p) — [stream](https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **MTA8 America** (1080p) — [stream](https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8) · [site](https://www.mta.tv/)
+- 🟢 **Noor TV** (720p) — [stream](https://sscsott.com/srt/noortvuk/index.m3u8) · [site](https://www.thenoor.tv/)
+- 🟢 **Safeer TV** (1080p) — [stream](https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8) · [site](https://safeertv.com/live/)
+- ⚪ **Faith UK** (1080p) — [stream](https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8) · [site](https://uk.myfaith.tv/)
+- ⚪ **Iqra Bangla** (576p) — [stream](https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8) · [site](https://iqra.tv/iqra-bangla/)
+- ⚪ **Panjab TV** (576p) — [stream](https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8) · [site](https://panjabtv.uk/)
+
+## Entertainment (16)
+
+- 🟢 **BBC First** — [stream](https://onyx1.mofta1.cfd/bibi1/usergendxn09l2s6cek.m3u8) · [site](https://www.bbcchannels.com/)
+- 🟢 **Crime + Investigation CEE** — [stream](http://88.212.15.19/live/test_cai_hevc/playlist.m3u8) · [site](https://www.crimeandinvestigation.nl/)
+- 🟢 **ENT Channel** (720p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
+- 🟢 **ENT Family** (720p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
+- 🟢 **Magnavision TV** (720p) — [stream](https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8) · [site](https://magnavision.tv/)
+- 🟢 **MTV Global** (720p) — [stream](http://dvr2.kablova.tv/MTV/index.m3u8) · [site](https://www.mtv.com/)
+- 🟢 **The Graham Norton Show** (1080p) — [stream](https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8)
+- 🟢 **Top Gear** (720p) — [stream](https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8) · [site](https://www.topgear.com/)
+- 🟢 **Zee One** (1080p) — [stream](https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8)
+- ⚪ **5USA** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10115/playlist.m3u8) · [site](https://www.channel5.com/channels/5usa)
+- ⚪ **BBC Brit** (1080p) — [stream](http://57.128.231.171:8080/309/index.m3u8) · [site](https://www.bbcafricachannels.com/channels/brit)
+- ⚪ **E4** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8) · [site](https://www.channel4.com/collection/e4)
+- ⚪ **ITV3** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10107/playlist.m3u8) · [site](https://www.itv.com/hub/itv3)
+- ⚪ **More4** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10114/playlist.m3u8) · [site](https://www.channel4.com/)
+- ⚪ **Star Bharat** (576p) — [stream](https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8)
+- ⚪ **StarPlus** (576p) — [stream](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8)
+
+## Music (13)
 
 - 🟢 **Afrobeat TV Entertainment** (1080p) — [stream](https://stream.ecable.tv/afrobeats/index.m3u8)
+- 🟢 **FMTV** — [stream](https://s2.tvdatta.com:3307/hybrid/play.m3u8) · [site](https://www.frecuenciamusicaltv.com/)
+- 🟢 **Now 70s** (720p) — [stream](https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8) · [site](https://www.nowmusic.com/)
+- 🟢 **Now 80s** (1080p) — [stream](https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8) · [site](https://www.nowmusic.com/)
 - 🟢 **Now 90s00s** (1080p) — [stream](https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8) · [site](https://www.nowmusic.com/)
-- 🟢 **That's 70s** (720p) — [stream](https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8) · [site](http://www.thats.tv/)
-- 🟢 **That's 80s** (720p) — [stream](https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8) · [site](http://www.thats.tv/)
+- 🟢 **NOW Rock** (1080p) — [stream](https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8) · [site](https://www.nowmusic.com/)
 - 🟢 **Totalmusic** (1080p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
 - 🟢 **Totalmusic 2000s** (720p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
 - 🟢 **Totalmusic 80s** (720p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
@@ -19,83 +63,81 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **Totalmusic Dance** (720p) — [stream](https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8) · [site](https://www.40mediagroup.com)
 - 🟢 **Trace UK** (1080p) — [stream](https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8) · [site](https://trace.plus/app)
 - 🟢 **V2BEAT TV** (720p) — [stream](https://abr.de1se01.v2beat.live/playlist.m3u8) · [site](https://www.vibee.tv/)
-- ⚪ **Clubland TV** (576i) — [stream](http://109.157.194.186:4040/clublandhls/now.m3u8) · [site](http://aatw.com/)
 
-## Religious (11)
+## Uncategorized (12)
 
-- 🟢 **Akaal Channel** (396p) — [stream](https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8) · [site](https://akaalchannel.tv/)
-- 🟢 **GOD TV** (396p) — [stream](https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8) · [site](https://www.god.tv/)
-- 🟢 **Islam Channel Urdu** (576p) — [stream](https://live-islamtv-urdu.simplestreamcdn.com/live13/islamtv_urdu/bitrate1.isml/live.m3u8) · [site](https://www.islamchannelurdu.tv/)
-- 🟢 **Kalemeh TV** — [stream](https://klmhls.wns.live/hls/stream.m3u8) · [site](https://kalemeh.tv/)
-- 🟢 **Kanshi TV** (720p) — [stream](https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8) · [site](https://www.kanshitv.co.uk/)
-- 🟢 **MTA1 World** (720p) — [stream](https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8) · [site](https://www.mta.tv/)
-- 🟢 **MTA2 Europe** (720p) — [stream](https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8) · [site](https://www.mta.tv/)
-- 🟢 **MTA6 Asia** (1080p) — [stream](https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8) · [site](https://www.mta.tv/)
-- 🟢 **MTA7 Asia** (1080p) — [stream](https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8) · [site](https://www.mta.tv/)
-- 🟢 **Noor TV** (720p) — [stream](https://sscsott.com/srt/noortvuk/index.m3u8) · [site](https://www.thenoor.tv/)
-- 🟢 **Safeer TV** (1080p) — [stream](https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8) · [site](https://safeertv.com/live/)
+- 🟢 **BBC News Pashto** (720p) — [stream](https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd) · [site](https://www.bbc.com/pashto)
+- 🟢 **Brit Asia TV** (1080p) — [stream](https://hls.autopo.st/hls/britasiatv/index.m3u8) · [site](https://britasia.tv/)
+- 🟢 **Hellenic TV** (720p) — [stream](https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8) · [site](https://www.hellenictv.net/)
+- 🟢 **Pop** (1080p) — [stream](https://amg01753-amg01753c6-samsung-au-6678.playouts.now.amagi.tv/playlist.m3u8) · [site](https://www.popfun.co.uk/)
+- 🟢 **Real Wild** (1080p) — [stream](https://lds-realwild-samsungau.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
+- 🟢 **S4C** (1080p) — [stream](https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd) · [site](https://www.s4c.cymru/)
+- 🟢 **Setareh TV** — [stream](https://setarehhls.wns.live/hls/stream.m3u8) · [site](https://www.setareh.tv/)
+- 🟢 **Sheffield Live TV** (360p) — [stream](http://tv.sheffieldlive.org/hls/main.m3u8) · [site](https://web.sheffieldlive.org/tv/)
+- 🟢 **Spark TV** (1080p) — [stream](https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8) · [site](https://www.sparkchannel.tv/)
+- 🟢 **Utsav Bharat** (720p) — [stream](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) · [site](https://www.hotstar.com/)
+- 🟢 **Utsav Plus** (720p) — [stream](https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8) · [site](https://www.hotstar.com/)
+- ⚪ **Sangat TV** (576p) — [stream](https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8) · [site](http://sangattelevision.org/)
 
 ## General (11)
 
 - 🟢 **Alb UK TV** (1080p) — [stream](http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8) · [site](https://albuk.tv/)
 - 🟢 **Anand TV** (720p) — [stream](https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8) · [site](https://anandmedia.net/livetv)
 - 🟢 **ATN Bangla UK** (576p) — [stream](https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8) · [site](http://atnbanglauk.tv/)
-- 🟢 **Canaf54 TV** — [stream](https://5caf24a595d94.streamlock.net:1937/pvyugfkzkc/pvyugfkzkc/playlist.m3u8) · [site](https://canaf54.tv/)
+- 🟢 **Deen TV** (576p) — [stream](https://ap02.iqplay.tv:8082/iqb8002/d33ntv/playlist.m3u8) · [site](http://www.deentv.uk/)
+- 🟢 **Der TV** — [stream](https://stream.berosat.live/hls/der-tv/der-tv.m3u8)
 - 🟢 **Hala London** (1080p) — [stream](https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8) · [site](https://halalondon.com/)
-- 🟢 **ITV2** (1080p) — [stream](https://xemzi.short.gy/1000012) · [site](https://www.itv.com/hub/itv2)
 - 🟢 **Kanal Jadid** — [stream](https://kjhls.wns.live/hls/stream.m3u8) · [site](https://kanaljadid.com/)
 - 🟢 **Latest TV** (480p) — [stream](https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8) · [site](https://thelatest.co.uk/)
-- ⚪ **BBC UHD 1** (1080p) — [stream](https://xemzi.short.gy/1000001) · [site](https://www.bbc.co.uk/iplayer/help/questions/features/uhd-connected-tv)
-- ⚪ **BBC UHD 2** (1080p) — [stream](https://xemzi.short.gy/1000002) · [site](https://www.bbc.co.uk/iplayer/help/questions/features/uhd-connected-tv)
-- ⚪ **Der TV** — [stream](https://stream.berosat.live/hls/der-tv/der-tv.m3u8)
+- ⚪ **BBC UHD 4** (720p) — [stream](http://45.14.84.37/bbc4/index.m3u8) · [site](https://www.bbc.co.uk/iplayer/help/questions/features/uhd-connected-tv)
+- ⚪ **Channel 4** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10104/playlist.m3u8) · [site](https://www.channel4.com/)
+- ⚪ **ITV4** (360p) — [stream](https://lb.iptvnetwork.net/ls28/10108/playlist.m3u8) · [site](https://www.itv.com/hub/itv4)
 
-## Uncategorized (11)
-
-- 🟢 **BBC News Pashto** (720p) — [stream](https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd) · [site](https://www.bbc.com/pashto)
-- 🟢 **Brit Asia TV** (1080p) — [stream](https://hls.autopo.st/hls/britasiatv/index.m3u8) · [site](https://britasia.tv/)
-- 🟢 **Hellenic TV** (720p) — [stream](https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8) · [site](https://www.hellenictv.net/)
-- 🟢 **Real Wild** (1080p) — [stream](https://lds-realwild-samsungau.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
-- 🟢 **S4C** (1080p) — [stream](https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8) · [site](https://www.s4c.cymru/)
-- 🟢 **Setareh TV** — [stream](https://setarehhls.wns.live/hls/stream.m3u8) · [site](https://www.setareh.tv/)
-- 🟢 **Spark TV** (1080p) — [stream](https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8) · [site](https://www.sparkchannel.tv/)
-- 🟢 **TalkTV** (1080p) — [stream](https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8) · [site](https://talk.tv/)
-- 🟢 **TBN UK** (1080p) — [stream](https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8) · [site](https://www.tbnuk.org/)
-- 🟢 **VoxAfrica** (720p) — [stream](http://69.64.57.208/voxafrica/playlist.m3u8) · [site](http://www.voxafrica.com/)
-- ⚪ **Takbeer TV** (720p) — [stream](https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8) · [site](http://takbeer.tv/)
-
-## Movies (6)
-
-- 🟢 **AMC Europe** — [stream](http://212.70.131.37:8000/play/a05k) · [site](https://uk.amc.com/)
-- 🟢 **Discover Film** (720p) — [stream](https://discoverfilm-discoverfilm-1-gb.samsung.wurl.tv/playlist.m3u8) · [site](https://discover.film/)
-- 🟢 **GREAT! movies** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8) · [site](https://www.greatnetwork.com/movies/)
-- 🟢 **GREAT! romance** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8) · [site](https://www.greatnetwork.com/moviesclassic/)
-- 🟢 **MyTime Movie Network** (1080p) — [stream](https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8) · [site](https://mytimemovienetwork.com/)
-- 🟢 **Nolly Africa** (1080p) — [stream](https://amg02784-amg02784c1-distrotv-us-3394.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-distrotvus/playlist.m3u8) · [site](https://www.africanmoviechannel.tv/products-and-services)
-
-## Kids (6)
-
-- 🟢 **Disney Channel EMEA** (576p) — [stream](http://185.102.171.218/DisneyChannel/index.m3u8) · [site](http://www.disneyme.com/)
-- 🟢 **JimJam Europe** (720p) — [stream](http://212.5.144.156:8080/jimjam/index.m3u8) · [site](https://pe.jimjam.tv/)
-- 🟢 **Moonbug Kids** (1080p) — [stream](https://moonbug-rokuus.amagi.tv/playlist.m3u8) · [site](https://www.moonbug.com/channel)
-- 🟢 **Teletubbies** (720p) — [stream](https://dv8lsrd8fecw9.cloudfront.net/master.m3u8)
-- 🟢 **Tiny Pop** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8) · [site](http://www.tinypop.com/)
-- ⚪ **Nickelodeon** (576p) — [stream](http://tvsen7.aynascope.net/nicklodean/index.m3u8) · [site](http://www.nick.co.uk/)
-
-## News (5)
+## News (9)
 
 - 🟢 **Afghanistan International** (720p) — [stream](https://hls.afintl.com/hls/stream.m3u8) · [site](https://www.afintl.com/)
 - 🟢 **BBC Arabic** (720p) — [stream](https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd) · [site](https://www.bbc.com/arabic)
 - 🟢 **BBC News** (1080p) — [stream](https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd) · [site](https://www.bbc.co.uk/tv/bbcnews)
 - 🟢 **BBC Persian** (1080p) — [stream](https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/hevc_iptv_mse_v0.mpd) · [site](https://www.bbc.com/persian)
 - 🟢 **CNBC UK** (1080p) — [stream](https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8) · [site](http://www.cnbc.com/europe-television/)
+- 🟢 **Dunya News UK** (720p) — [stream](https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8) · [site](https://dunyanews.tv/)
+- 🟢 **GB News** (1080p) — [stream](https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8) · [site](https://www.gbnews.uk/)
+- 🟢 **Iran International** (1080p) — [stream](https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8) · [site](https://iranintl.com/)
+- ⚪ **IraneFarda TV** — [stream](https://iranefardalive.com/stream/live.m3u8) · [site](http://iranefardalive.com/)
 
-## Entertainment (5)
+## Kids (7)
 
-- 🟢 **Crime + Investigation CEE** — [stream](http://88.212.15.19/live/test_cai_hevc/playlist.m3u8) · [site](https://www.crimeandinvestigation.nl/)
-- 🟢 **MTV Global** (576p) — [stream](https://shift03.isp.bg/MTVEurope/index.m3u8) · [site](https://www.mtv.com/)
-- 🟢 **The Graham Norton Show** (1080p) — [stream](https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8)
-- 🟢 **Top Gear** (720p) — [stream](https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8) · [site](https://www.topgear.com/)
-- 🟢 **Zee One** (1080p) — [stream](https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8)
+- 🟢 **BabyTV** (1080p) — [stream](http://38.44.109.41:8003/play/a0eh) · [site](http://www.babytv.com/)
+- 🟢 **JimJam Europe** (720p) — [stream](http://212.5.144.156:8080/jimjam/index.m3u8) · [site](https://pe.jimjam.tv/)
+- 🟢 **Moonbug Kids** (1080p) — [stream](https://moonbug-rokuus.amagi.tv/playlist.m3u8) · [site](https://www.moonbug.com/channel)
+- 🟢 **Teletubbies** (720p) — [stream](https://dv8lsrd8fecw9.cloudfront.net/master.m3u8)
+- 🟢 **Tiny Pop** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8) · [site](http://www.tinypop.com/)
+- ⚪ **Cartoonito CEE** — [stream](http://88.212.15.17/live/test_boomerang_tizen/playlist.m3u8) · [site](http://www.boomerangtv.co.uk/)
+- ⚪ **Nickelodeon Global** (576p) — [stream](http://103.151.60.162:2122/play/a017/index.m3u8?hls) · [site](https://www.nick.com/global)
+
+## Movies (5)
+
+- 🟢 **AMC Europe** (576p) — [stream](http://hls127.freeott.top:8080/BG_AMC/video.m3u8) · [site](https://uk.amc.com/)
+- 🟢 **GREAT! movies** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8) · [site](https://www.greatnetwork.com/movies/)
+- 🟢 **GREAT! romance** (1080p) — [stream](https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8) · [site](https://www.greatnetwork.com/moviesclassic/)
+- 🟢 **MyTime Movie Network** (1080p) — [stream](https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8) · [site](https://mytimemovienetwork.com/)
+- 🟢 **Nolly Africa** (1080p) — [stream](https://amg02784-amg02784c1-distrotv-us-3394.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-distrotvus/playlist.m3u8) · [site](https://www.africanmoviechannel.tv/products-and-services)
+
+## Series (5)
+
+- 🟢 **BBC Drama** (1080p) — [stream](https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8) · [site](https://pluto.tv/en/live-tv/bbc-drama-es)
+- 🟢 **Don't Tell The Bride** (1080p) — [stream](https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
+- 🟢 **Most Haunted** (1080p) — [stream](https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
+- 🟢 **True Crime** (1080p) — [stream](https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8) · [site](https://www.truecrime-tv.co.uk/)
+- 🟢 **Viasat Epic Drama** (576p) — [stream](http://195.189.60.253/118/index.m3u8)
+
+## Sports (5)
+
+- 🟢 **DAZN Combat** (684p) — [stream](https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8) · [site](https://www.dazn.com/)
+- 🟢 **FIFA+** (720p) — [stream](https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8) · [site](https://www.plus.fifa.com/)
+- 🟢 **FIFA+ Women** (720p) — [stream](https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8) · [site](https://www.plus.fifa.com/)
+- 🟢 **Strongman Champions League** (720p) — [stream](https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8) · [site](https://rightsbooster.com/fast-channels)
+- ⚪ **Setanta Sports** (1080p) — [stream](http://stream.mcquack.net/313/index.m3u8)
 
 ## Shop (5)
 
@@ -105,39 +147,36 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 - 🟢 **QVC Style** (540p) — [stream](https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8) · [site](https://www.qvcuk.com/)
 - 🟢 **TJC** (1080p) — [stream](https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8) · [site](https://www.tjc.co.uk/)
 
-## Series (4)
+## Documentary (3)
 
-- 🟢 **BBC Drama** (1080p) — [stream](https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8) · [site](https://pluto.tv/en/live-tv/bbc-drama-es)
-- 🟢 **Don't Tell The Bride** (1080p) — [stream](https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
-- 🟢 **Most Haunted** (1080p) — [stream](https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
-- 🟢 **True Crime** (1080p) — [stream](https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8) · [site](https://www.truecrime-tv.co.uk/)
-
-## Documentary (4)
-
-- 🟢 **BBC Earth** (1080p) — [stream](http://185.102.171.218/BBCEarth/index.m3u8)
+- 🟢 **BBC Earth** (1080p) — [stream](http://57.128.231.171:8080/307/index.m3u8)
 - 🟢 **History Hit** (1080p) — [stream](https://lds-timeline-rakuten.amagi.tv/playlist.m3u8) · [site](https://www.historyhit.com/)
 - 🟢 **Jail** — [stream](https://e85541db4ae943d9b5a09477d6b1d8ab.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Jail/playlist.m3u8) · [site](https://rightsbooster.com/fast-channels)
-- ⚪ **Sky Nature** (576p) — [stream](https://tvsen6.aynaott.com/skynature/index.m3u8) · [site](https://www.sky.com/watch/sky-nature)
 
-## Sports (4)
+## Education (2)
 
-- 🟢 **Strongman Champions League** (720p) — [stream](https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8) · [site](https://rightsbooster.com/fast-channels)
-- 🟢 **talkSPORT** (1080p) — [stream](https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8) · [site](https://talksport.com/)
-- ⚪ **DAZN 5** — [stream](http://znty.dyndns.org:5010/hls/eleven5.m3u8) · [site](https://www.elevensports.pt/)
-- ⚪ **Sky Sports Cricket** (1080p) — [stream](https://xemzi.short.gy/2000006) · [site](https://www.skysports.com/)
+- 🟢 **Al Hiwar TV** (1080p) — [stream](https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8) · [site](https://www.alhiwar.tv/)
+- 🟢 **English Club TV** (576i) — [stream](https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8) · [site](http://english-club.tv/)
+
+## Lifestyle (2)
+
+- 🟢 **Hobby Maker** (720p) — [stream](https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8) · [site](https://www.hobbymaker.co.uk/)
+- ⚪ **BBC Lifestyle** (1080p) — [stream](http://57.128.231.171:8080/305/index.m3u8) · [site](https://www.bbcstudios.com/)
+
+## Animation (2)
+
+- 🟢 **Mr Bean Animated** (1080p) — [stream](https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8)
+- ⚪ **Cartoon Network CEE** (1080p) — [stream](http://57.128.231.171:8080/293/index.m3u8)
+
+## Cooking (2)
+
+- ⚪ **Foodxp** (1080p) — [stream](https://techtraveleat.in/stream.m3u8?id=foodxp) · [site](https://www.foodxp.com/)
+- ⚪ **Master Chefs Academy TV** (720p) — [stream](https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8) · [site](https://platform-iuoamc.uk/tv)
 
 ## Comedy (2)
 
 - 🟢 **Mr Bean Live Action** (1080p) — [stream](https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8)
-- 🟢 **The Chat Show Channel** (1080p) — [stream](https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8) · [site](https://www.littledotstudios.com/en-us/channels)
-
-## Education (1)
-
-- 🟢 **Al Hiwar TV** (1080p) — [stream](https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8) · [site](https://www.alhiwar.tv/)
-
-## Lifestyle (1)
-
-- 🟢 **BBC Lifestyle** (720p) — [stream](https://cdn4.skygo.mn/live/disk1/BBC_lifestyle/HLSv3-FTA/BBC_lifestyle.m3u8) · [site](https://www.bbcstudios.com/)
+- ⚪ **Planet Fun** (1080p) — [stream](http://66.102.126.10:8000/play/a02k/index.m3u8) · [site](https://www.mimyuni.com/)
 
 ## Culture (1)
 
@@ -147,11 +186,15 @@ Status: 🟢 live · ⚪ not yet health-checked (streams churn — re-run script
 
 - 🟢 **Horse & Country TV** (1080p) — [stream](https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8) · [site](https://horseandcountry.tv/)
 
-## Animation (1)
-
-- 🟢 **Mr Bean Animated** (1080p) — [stream](https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8)
-
 ## Weather (1)
 
 - 🟢 **Sky News Weather** (720p) — [stream](https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8) · [site](https://news.sky.com/weather)
+
+## Relax (1)
+
+- 🟢 **Space Live powered by sen** (1080p) — [stream](https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8) · [site](https://www.sen.com/live)
+
+## Science (1)
+
+- 🟢 **Wonder** (1080p) — [stream](https://lds-wonder-rakuten.amagi.tv/playlist.m3u8) · [site](https://www.littledotstudios.com/en-gb/channels)
 
